@@ -10,3 +10,9 @@
 - **API CORS**: `b2b-aidodo-api` `ALWAYS_ALLOWED` 에 `https://axc.aidodo.kr`·`https://www.axc.aidodo.kr` 추가 후 Render 재배포 — 프리플라이트 204·세션 probe 200, `/intake/` 접수와 통합 로그인 위젯 정상.
 - **헤더**: 11개 메뉴 + KR/EN + 계정 + CTA 가 1001~1160px 에서 6px 넘치던 문제 수정(좁은 데스크톱에서 「대표 허브」·「필요 서류」·「저서」 접기).
 - **검증(라이브)**: 1440·1280·1180·1024·768·390 — 가로 넘침 0px, 콘솔 에러 0. `/`·`/pro/`·`/intake/`·`/en/`·`/directory/`·`/b2b/`·`/privacy.html`·`/terms.html` 200. HTTPS 인증서 발급 완료.
+
+## 2026-12-13 — AI 고객센터 임베드 챗봇 (cs.aidodo.kr)
+
+- `index.html` 끝에 한 줄: `<script src="https://cs.aidodo.kr/widget.js" data-site="axc" defer></script>` — 우측 하단 「AI 상담」 → AXC 상담 AI(03) 인사 → 상담 접수·전체 화면(`https://cs.aidodo.kr/?site=axc`).
+- 라이브 검증(Playwright 1440×900 · 390×844): 위젯 노출·전담 에이전트 인사말·콘솔 에러 0·페이지 오류 0·가로 넘침 0px(`scrollWidth == innerWidth`).
+- 스크린샷: `work/cs-aidodo/.qa/embed8/axc-*.png`
