@@ -103,19 +103,17 @@
     padding:8px 12px;border-radius:9px;cursor:pointer;
   }
   /* language switch (KR | EN) */
-  .lang-switch{
-    display:inline-flex;align-items:center;gap:2px;padding:3px;flex:0 0 auto;
+  /* Language — globe + current code dropdown (same as the Korean site) */
+  .lang-dd{position:relative;display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 7px 0 9px;
     border:1px solid var(--line);border-radius:999px;background:#fff;box-shadow:var(--shadow-sm);
-  }
-  .lang-switch a{
-    display:block;text-decoration:none;font-size:11px;font-weight:750;letter-spacing:.09em;
-    line-height:1;color:var(--muted);padding:6px 9px;border-radius:999px;
-    transition:background .15s ease,color .15s ease;
-  }
-  .lang-switch a:hover{color:var(--navy);background:var(--soft-2);}
-  .lang-switch a[aria-current="page"]{background:var(--navy);color:#fff;}
-  .lang-switch a[aria-current="page"]:hover{background:var(--navy);color:#fff;}
-  .lang-switch a:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
+    color:var(--slate);flex:0 0 auto;cursor:pointer;}
+  .lang-dd:hover{border-color:#CBD5E1;color:var(--navy);}
+  .lang-dd:focus-within{outline:2px solid var(--accent);outline-offset:2px;}
+  .lang-dd-ic{width:14px;height:14px;flex:0 0 auto;}
+  .lang-dd-arrow{width:11px;height:11px;flex:0 0 auto;opacity:.55;}
+  .lang-dd-code{font-size:11px;font-weight:800;letter-spacing:.04em;line-height:1;}
+  .lang-dd-sel{position:absolute;inset:0;width:100%;height:100%;margin:0;border:0;padding:0;opacity:0;
+    -webkit-appearance:none;appearance:none;font-size:16px;cursor:pointer;background:#fff;}
 
   /* ---------- buttons ---------- */
   .btn{
@@ -1028,8 +1026,6 @@
   @media (max-width:420px){
     .hero-facts{grid-template-columns:1fr 1fr;}
     .chk-item{padding:11px 12px;}
-    .lang-switch{padding:2px;gap:0;}
-    .lang-switch a{font-size:10px;padding:6px 7px;}
   }
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto;}
@@ -1403,10 +1399,15 @@
       <a href="#check">Self-check</a>
       <a href="#books">Author</a>
     </nav>
-    <div class="lang-switch" role="group" aria-label="Language · 언어 선택">
-      <a href="/" hreflang="ko" lang="ko">KR</a>
-      <a href="/en/" hreflang="en" lang="en" aria-current="page">EN</a>
-    </div>
+    <label class="lang-dd" title="Language · 언어 선택">
+      <svg class="lang-dd-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M3.8 12h16.4M12 3.8c2.2 2.3 3.3 5.1 3.3 8.2s-1.1 5.9-3.3 8.2c-2.2-2.3-3.3-5.1-3.3-8.2s1.1-5.9 3.3-8.2Z"/></svg>
+      <span class="lang-dd-code">EN</span>
+      <svg class="lang-dd-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+      <select class="lang-dd-sel" data-lang-nav aria-label="Language · 언어 선택">
+        <option value="/">한국어 (KO)</option>
+        <option value="/en/" selected>English (EN)</option>
+      </select>
+    </label>
       <div id="aidodoAccount" data-aidodo-account data-site="aidodo" data-theme="light"></div>
     <a class="btn btn-primary btn-sm nav-cta" href="https://bitcard.gumroad.com/l/lino-ai-triage" target="_blank" rel="noopener">$149 Report</a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
@@ -1654,12 +1655,16 @@
           <p>Public procurement 39,002 + venture-confirmed 25,964 + MainBiz 18,389 + Innobiz 15,881 + KOTRA overseas 4,769 + BI centres 4,029 + Gobiz 221 + 103 hand-verified partners. Separately, 31,693 foreign entities of Korean companies from the KOTRA overseas directory. Cut by sector and region, so the market in a brief is counted before it is described.</p>
         </div>
         <div class="notice">
+          <b>39,874 global SMEs · 21 countries</b>
+          <p>Overseas small and mid-sized companies collected and cleaned in-house: 6,273 with a contact, 3,249 of those with a verified e-mail. Cut by country and sector to set overseas sales priorities.</p>
+        </div>
+        <div class="notice">
           <b>40,230 import inquiries · 121 countries</b>
           <p>Real import requests: cosmetics 3,120 · food 2,089 · semiconductor and electronics 1,487 · supplements 1,093 · medical and wellness 752. They set the order of export priorities by country and product.</p>
         </div>
         <div class="notice">
-          <b>2,753,776 storefronts · 247 categories</b>
-          <p>The KOSME commercial-district dataset. With KAMF it is being loaded province by province across all 17 regions and is not complete yet — what exists today is the source scale and the category system.</p>
+          <b>3,184,227 stores — 256 districts in Korea + 95 overseas cities</b>
+          <p>2,753,778 KOSME commercial-district records (247 categories) plus 430,449 stores across 95 overseas cities: the KAMF directory, loaded as of 13 December 2026. AI answering per store opens only after the owner opts in.</p>
         </div>
       </div>
       <div class="fixed-line">
@@ -1949,7 +1954,7 @@
           <div class="ent-item"><p class="ei-n">TRACE</p><p class="ei-d">Approval and execution record — who confirmed what, kept as an audit log</p></div>
           <div class="ent-item"><p class="ei-n">AI DODO</p><p class="ei-d">AX agent platform — the engine under the diagnosis, execution and settlement of all six sites</p></div>
         </div>
-        <div class="ent-foot"><span>KRSYS product &amp; build enquiries · +82 1544-7668 · cs@krsys.net</span><a href="https://www.krsys.net" target="_blank" rel="noopener">www.krsys.net ↗</a></div>
+        <div class="ent-foot"><span>KRSYS product &amp; build enquiries · +82 1544-7668 · ydlee@krsys.net</span><a href="https://www.krsys.net" target="_blank" rel="noopener">www.krsys.net ↗</a></div>
       </div>
 
       <div class="table-wrap run-map">
@@ -2311,10 +2316,11 @@
 <nav class="eco" aria-labelledby="ecoSitesTitle">
   <div class="eco-head">
     <p class="eco-kicker" id="ecoSitesTitle">Related Sites · AIDODO Ecosystem</p>
-    <p class="eco-lead">Eight sites run by the same team and the same engine.</p>
+    <p class="eco-lead">Ten sites run by the same team and the same engine.</p>
   </div>
   <ul class="eco-grid">
-    <li><a class="eco-card is-current" href="https://aidodo.kr/" aria-current="page"><span class="eco-name">AIDODO · Lino<span class="eco-tag">Current site</span></span><span class="eco-role">Practical AX consulting — from the brief to execution on six platforms</span><span class="eco-dom">aidodo.kr</span></a></li>
+    <li><a class="eco-card" href="https://aidodo.kr/"><span class="eco-name">AIDODO · Main hub</span><span class="eco-role">The hub that links ten sites under one account — goals, knowledge center</span><span class="eco-dom">aidodo.kr</span></a></li>
+    <li><a class="eco-card is-current" href="https://axc.aidodo.kr/en/" aria-current="page"><span class="eco-name">AXC · AX diagnosis<span class="eco-tag">Current site</span></span><span class="eco-role">Free 1-minute self-check → $149 4-page brief → execution. By Author Lino</span><span class="eco-dom">axc.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://pro.aidodo.kr/"><span class="eco-name">AIDODO PRO · Expert twin market</span><span class="eco-role">Verified experts’ PANC twins take the first consultation and pre-arrangement, 24/7 — 5 languages, PWA</span><span class="eco-dom">pro.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://showcase.aidodo.kr/"><span class="eco-name">AIDODO Showcase · Life and judgement record</span><span class="eco-role">One line is enough — it is sorted into a record, and judgement cases feed market research and hiring matches</span><span class="eco-dom">showcase.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://b2b.aidodo.kr/"><span class="eco-name">AIDODO B2B · Global Trade</span><span class="eco-role">Cross-border B2B sourcing desk across seven verticals</span><span class="eco-dom">b2b.aidodo.kr</span></a></li>
@@ -2322,6 +2328,7 @@
     <li><a class="eco-card" href="https://bpo.aidodo.kr/"><span class="eco-name">AIDODO AI Outsourcing</span><span class="eco-role">Call centre, CS, trade documents and settlement — AI BPO</span><span class="eco-dom">bpo.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://pay.aidodo.kr/"><span class="eco-name">AIDODO Pay · Non-Custodial Global Settlement</span><span class="eco-role">Non-custodial payment orchestration — Korea and Hong Kong settlement entities</span><span class="eco-dom">pay.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://kamf.aidodo.kr/"><span class="eco-name">KAMF · Store AI Manager</span><span class="eco-role">Guest ↔ store — bookings, guidance, proof of visit; the owner's SNS and tax assistant</span><span class="eco-dom">kamf.aidodo.kr</span></a></li>
+    <li><a class="eco-card" href="https://geo.aidodo.kr/"><span class="eco-name">AIDODO GEO · AI search audit</span><span class="eco-role">Measures how AI search reads you — generates llms.txt and JSON-LD</span><span class="eco-dom">geo.aidodo.kr</span></a></li>
   </ul>
 </nav>
     <div class="foot-grid">
@@ -2511,5 +2518,6 @@
 </script>
 
 <script src="https://cloud.aidodo.kr/assets/account-widget.js?v=20261212bw2" defer></script>
+<script>(function(){var s=document.querySelector('[data-lang-nav]');if(s)s.addEventListener('change',function(){location.href=s.value;});})();</script>
 </body>
 </html>

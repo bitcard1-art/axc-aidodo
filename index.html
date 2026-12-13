@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AXC · 실전 AX 컨설팅 — AX 경영진단에서 실행까지 | 리노(Lino) · 케이알시스</title>
-<meta name="description" content="AXC(axc.aidodo.kr) — 우리 회사는 어디에서 멈추는가. 작가 리노(Lino)의 AX 경영진단이자 AIDODO 8개 사이트의 관문. 업무 하나를 네 쪽 진단서로 쪼개고, 진단에서 끝나지 않고 AIDODO 8개 사이트(본진·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)까지 같은 계정으로 연결하는 실전 AX 컨설팅. 1차 소견은 즉시, 진단서 PDF는 영업일 24시간 내 이메일로. 케이알시스(krsys.net) 창업자이자 의장 이영도(작가 리노).">
+<meta name="description" content="AXC(axc.aidodo.kr) — 우리 회사는 어디에서 멈추는가. 작가 리노(Lino)의 AX 경영진단이자 AIDODO 열 개 사이트의 관문. 업무 하나를 네 쪽 진단서로 쪼개고, 진단에서 끝나지 않고 AIDODO 열 개 사이트(대표 허브·AXC·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase·GEO)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)까지 같은 계정으로 연결하는 실전 AX 컨설팅. 1차 소견은 즉시, 진단서 PDF는 영업일 24시간 내 이메일로. 케이알시스(krsys.net) 창업자이자 의장 이영도(작가 리노).">
 <meta name="author" content="이영도(Lino)">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://axc.aidodo.kr/">
@@ -15,14 +15,14 @@
 <meta property="og:site_name" content="AXC · 실전 AX 컨설팅">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="진단에서 실행까지 · 실전 AX 컨설팅 | AIDODO 리노">
-<meta property="og:description" content="AXC · 중소기업 AX 전환(AI 전환) · 업무 하나를 네 쪽 진단서로 영업일 24시간 내 납품하고, AIDODO 8개 사이트(본진·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)로 실행까지 연결합니다. 케이알시스 창업자이자 의장 이영도(작가 리노).">
+<meta property="og:description" content="AXC · 중소기업 AX 전환(AI 전환) · 업무 하나를 네 쪽 진단서로 영업일 24시간 내 납품하고, AIDODO 열 개 사이트(대표 허브·AXC·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase·GEO)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)로 실행까지 연결합니다. 케이알시스 창업자이자 의장 이영도(작가 리노).">
 <meta property="og:url" content="https://axc.aidodo.kr/">
 <meta property="og:image" content="https://axc.aidodo.kr/assets/og-aidodo.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="진단에서 실행까지 · 실전 AX 컨설팅 | AIDODO 리노">
-<meta name="twitter:description" content="업무 하나를 네 쪽 진단서로, 진단에서 끝나지 않고 AIDODO 8개 사이트(본진·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase)와 케이알시스 엔터프라이즈로 실행까지. 1차 소견은 즉시, 진단서는 영업일 24시간 내.">
+<meta name="twitter:description" content="업무 하나를 네 쪽 진단서로, 진단에서 끝나지 않고 AIDODO 열 개 사이트(대표 허브·AXC·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase·GEO)와 케이알시스 엔터프라이즈로 실행까지. 1차 소견은 즉시, 진단서는 영업일 24시간 내.">
 <meta name="twitter:image" content="https://axc.aidodo.kr/assets/og-aidodo.jpg">
 <meta name="theme-color" content="#0F172A">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -109,19 +109,17 @@
     padding:8px 12px;border-radius:9px;cursor:pointer;
   }
   /* language switch (KR | EN) */
-  .lang-switch{
-    display:inline-flex;align-items:center;gap:2px;padding:3px;flex:0 0 auto;
+  /* 언어 선택 — 지구본 + 현재 언어 코드 드롭다운 (전 화면 공통) */
+  .lang-dd{position:relative;display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 7px 0 9px;
     border:1px solid var(--line);border-radius:999px;background:#fff;box-shadow:var(--shadow-sm);
-  }
-  .lang-switch a{
-    display:block;text-decoration:none;font-size:11px;font-weight:750;letter-spacing:.09em;
-    line-height:1;color:var(--muted);padding:6px 9px;border-radius:999px;
-    transition:background .15s ease,color .15s ease;
-  }
-  .lang-switch a:hover{color:var(--navy);background:var(--soft-2);}
-  .lang-switch a[aria-current="page"]{background:var(--navy);color:#fff;}
-  .lang-switch a[aria-current="page"]:hover{background:var(--navy);color:#fff;}
-  .lang-switch a:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
+    color:var(--slate);flex:0 0 auto;cursor:pointer;}
+  .lang-dd:hover{border-color:#CBD5E1;color:var(--navy);}
+  .lang-dd:focus-within{outline:2px solid var(--accent);outline-offset:2px;}
+  .lang-dd-ic{width:14px;height:14px;flex:0 0 auto;}
+  .lang-dd-arrow{width:11px;height:11px;flex:0 0 auto;opacity:.55;}
+  .lang-dd-code{font-size:11px;font-weight:800;letter-spacing:.04em;line-height:1;}
+  .lang-dd-sel{position:absolute;inset:0;width:100%;height:100%;margin:0;border:0;padding:0;opacity:0;
+    -webkit-appearance:none;appearance:none;font-size:16px;cursor:pointer;background:#fff;}
 
   /* ---------- buttons ---------- */
   .btn{
@@ -821,7 +819,7 @@
   .biz a{color:#C7D2E2;text-decoration:none;border-bottom:1px solid rgba(199,210,226,.35);}
   .biz a:hover{color:#fff;border-bottom-color:rgba(255,255,255,.7);}
 
-  /* ---------- 진단 다음 · AIDODO 8개 사이트 지도 · 케이알시스 엔터프라이즈 ---------- */
+  /* ---------- 진단 다음 · AIDODO 열 개 사이트 지도 · 케이알시스 엔터프라이즈 ---------- */
   .run-plat{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
   .run-plat li{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 15px 14px;}
   .run-plat li.is-now{border-color:rgba(176,131,68,.55);background:#FBF7F1;}
@@ -1052,8 +1050,6 @@
   @media (max-width:420px){
     .hero-facts{grid-template-columns:1fr 1fr;}
     .chk-item{padding:11px 12px;}
-    .lang-switch{padding:2px;gap:0;}
-    .lang-switch a{font-size:10px;padding:6px 7px;}
   }
   /* 상단 계정 버튼 · AIDODO 통합 회원(cloud.aidodo.kr/account/) */
   .nav-account{
@@ -1102,7 +1098,7 @@
       "@id": "https://aidodo.kr/#webpage",
       "url": "https://aidodo.kr/",
       "name": "aidodo.kr · 실전 AX 컨설팅 — 진단에서 실행까지 | 리노(Lino) — 케이알시스 창업자 이영도",
-      "description": "중소·중견기업 오너가 말한 업무 하나를 네 쪽 맞춤 진단서로 정리하고, 진단에서 끝나지 않고 AIDODO 8개 사이트(본진·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)로 실행까지 연결하는 실전 AX 컨설팅. 1차 소견은 즉시, 진단서는 영업일 24시간 내 이메일 납품.",
+      "description": "중소·중견기업 오너가 말한 업무 하나를 네 쪽 맞춤 진단서로 정리하고, 진단에서 끝나지 않고 AIDODO 열 개 사이트(대표 허브·AXC·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase·GEO)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)로 실행까지 연결하는 실전 AX 컨설팅. 1차 소견은 즉시, 진단서는 영업일 24시간 내 이메일 납품.",
       "isPartOf": {
         "@id": "https://aidodo.kr/#website"
       },
@@ -1226,7 +1222,7 @@
       ],
       "serviceType": "AX 전환 진단 · AI 업무 전환 컨설팅",
       "category": "경영 컨설팅",
-      "description": "대표가 말한 업무 하나를 네 쪽 맞춤 진단서로 정리하는 실전 AX 컨설팅입니다. AX 전환(AI 전환)에서 일이 멈추는 지점을 고객·사람·자원·비용 네 축으로 진단하고, AI 에이전트 업무 설계와 사람의 승인 경계(개입의 문), 예외·승인 기록(Trace)을 문서로 정리해 영업일 24시간 내 이메일로 납품합니다. 진단 상품에 구축·개발·운영은 포함하지 않으며, 실행은 AIDODO 8개 사이트(본진·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase)와 케이알시스 엔터프라이즈 제품(KR OFFICE·PANC·KAMF·TRACE·AI DODO)의 별도 계약으로 이어집니다. 법률·세무·노무 판단은 포함하지 않고, 측정하지 않은 성과 수치를 만들지 않습니다.",
+      "description": "대표가 말한 업무 하나를 네 쪽 맞춤 진단서로 정리하는 실전 AX 컨설팅입니다. AX 전환(AI 전환)에서 일이 멈추는 지점을 고객·사람·자원·비용 네 축으로 진단하고, AI 에이전트 업무 설계와 사람의 승인 경계(개입의 문), 예외·승인 기록(Trace)을 문서로 정리해 영업일 24시간 내 이메일로 납품합니다. 진단 상품에 구축·개발·운영은 포함하지 않으며, 실행은 AIDODO 열 개 사이트(대표 허브·AXC·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase·GEO)와 케이알시스 엔터프라이즈 제품(KR OFFICE·PANC·KAMF·TRACE·AI DODO)의 별도 계약으로 이어집니다. 법률·세무·노무 판단은 포함하지 않고, 측정하지 않은 성과 수치를 만들지 않습니다.",
       "provider": {
         "@id": "https://aidodo.kr/#business"
       },
@@ -1394,7 +1390,7 @@
           "name": "진단서를 받고 나면, 실제 구축까지 해 주나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "진단 상품 자체에는 구축·개발·운영이 포함되지 않습니다. 대신 같은 사람이 운영하는 AIDODO 8개 사이트(본진·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase)가 이미 돌아가고 있어, 진단서의 일 나누기 표를 그대로 실행으로 옮길 수 있습니다 — 직접 운영은 KR AX Cloud(cloud.aidodo.kr), 일을 통째로 맡기는 것은 AI BPO(bpo.aidodo.kr), 해외 응대는 B2B 소싱 데스크(b2b.aidodo.kr), 정산은 AIDODO Pay(pay.aidodo.kr)입니다. 사내 구축은 케이알시스 정식 제품(KR OFFICE·PANC·KAMF·TRACE·AI DODO) 트랙으로 별도 견적·계약합니다."
+            "text": "진단 상품 자체에는 구축·개발·운영이 포함되지 않습니다. 대신 같은 사람이 운영하는 AIDODO 열 개 사이트(대표 허브·AXC·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase·GEO)가 이미 돌아가고 있어, 진단서의 일 나누기 표를 그대로 실행으로 옮길 수 있습니다 — 직접 운영은 KR AX Cloud(cloud.aidodo.kr), 일을 통째로 맡기는 것은 AI BPO(bpo.aidodo.kr), 해외 응대는 B2B 소싱 데스크(b2b.aidodo.kr), 정산은 AIDODO Pay(pay.aidodo.kr)입니다. 사내 구축은 케이알시스 정식 제품(KR OFFICE·PANC·KAMF·TRACE·AI DODO) 트랙으로 별도 견적·계약합니다."
           }
         }
       ]
@@ -1436,10 +1432,15 @@
       <a href="#books">저서</a>
       <a href="https://aidodo.kr/">대표 허브</a>
     </nav>
-    <div class="lang-switch" role="group" aria-label="언어 선택 · Language">
-      <a href="/" hreflang="ko" lang="ko" aria-current="page">KR</a>
-      <a href="/en/" hreflang="en" lang="en">EN</a>
-    </div>
+    <label class="lang-dd" title="언어 선택 · Language">
+      <svg class="lang-dd-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M3.8 12h16.4M12 3.8c2.2 2.3 3.3 5.1 3.3 8.2s-1.1 5.9-3.3 8.2c-2.2-2.3-3.3-5.1-3.3-8.2s1.1-5.9 3.3-8.2Z"/></svg>
+      <span class="lang-dd-code">KO</span>
+      <svg class="lang-dd-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>
+      <select class="lang-dd-sel" data-lang-nav aria-label="언어 선택 · Language">
+        <option value="/" selected>한국어 (KO)</option>
+        <option value="/en/">English (EN)</option>
+      </select>
+    </label>
       <div id="aidodoAccount" data-aidodo-account data-site="aidodo" data-theme="light"></div>
     <a class="acct-fallback" href="https://cloud.aidodo.kr/account/?next=https%3A%2F%2Faidodo.kr%2F" data-aidodo-fallback aria-label="로그인 · AIDODO 통합 회원">로그인</a>
     <a class="btn btn-primary btn-sm nav-cta" href="https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw" target="_blank" rel="noopener">24시간 AI 명함</a>
@@ -1466,7 +1467,7 @@
           <li><b>₩0</b><span>무료 자가진단 · 소견</span></li>
           <li><b>$149</b><span>4쪽 맞춤 진단서</span></li>
           <li><b>영업일 24시간</b><span>이메일 납품</span></li>
-          <li><b>8개</b><span>AIDODO 사이트 · 한 계정</span></li>
+          <li><b>10개</b><span>AIDODO 사이트 · 한 계정</span></li>
         </ul>
       </div>
       <div class="hero-video" id="ax-preview">
@@ -1505,7 +1506,7 @@
     <div class="container band-inner">
       <span>케이알시스 창업자 · 의장</span>
       <span>출간·집필 저서 3권 · 878쪽 학습자료</span>
-      <span>AIDODO 8개 사이트 · 한 계정</span>
+      <span>AIDODO 열 개 사이트 · 한 계정</span>
       <span>60분 온라인 경영진 라이브 특강</span>
       <span>판크 AI 명함 24시간 응대</span>
       <span class="band-patent"><i>특허출원 2건 · <b class="band-num">10-2026-0142305</b> · <b class="band-num">10-2026-0142332</b></i></span>
@@ -1524,10 +1525,10 @@
       <div class="mission-grid">
         <article class="mission-card">
           <p class="mc-k">사람 고객</p>
-          <h3>사장님·기업 — 여덟 개 사이트를 한 계정으로</h3>
-          <p class="mc-d">aidodo·b2b·cloud·bpo·pay·kamf·pro·showcase 여덟 개 사이트를 통합 회원 하나로 씁니다. 진단에서 시작한 일이 실행·정산까지 같은 계정에서 이어집니다.</p>
+          <h3>사장님·기업 — 열 개 사이트를 한 계정으로</h3>
+          <p class="mc-d">aidodo·b2b·cloud·bpo·pay·kamf·pro·showcase 열 개 사이트를 통합 회원 하나로 씁니다. 진단에서 시작한 일이 실행·정산까지 같은 계정에서 이어집니다.</p>
           <ul class="mission-list">
-            <li><b>통합 회원 <a href="https://cloud.aidodo.kr/account/">/account/</a></b> — 여덟 사이트를 한 계정으로. 접수·진행 상태는 aidodo·b2b·cloud·bpo·pay 다섯 사이트부터 이 한곳에 모입니다.</li>
+            <li><b>통합 회원 <a href="https://cloud.aidodo.kr/account/">/account/</a></b> — 열 사이트를 한 계정으로. 접수·진행 상태는 aidodo·b2b·cloud·bpo·pay 다섯 사이트부터 이 한곳에 모입니다.</li>
             <li><b>결제</b> — 카드·계좌이체. 기업은 정산 완료 건 기준 <b>0.5% 월말 인보이스</b>로 청구합니다.</li>
             <li><b>확정은 사람이</b> — AI가 실행하고, 계약·가격·승인은 사장님이 합니다.</li>
           </ul>
@@ -1659,7 +1660,7 @@
                 <th scope="row">진단 이후</th>
                 <td data-l="무료 설문">점수 한 장에서 끝</td>
                 <td data-l="사람 컨설팅">보고서에서 끝나고, 실행은 다시 발주</td>
-                <td data-l="리노 진단" class="is-lino">AIDODO 8개 사이트 · 케이알시스 엔터프라이즈로 바로 연결</td>
+                <td data-l="리노 진단" class="is-lino">AIDODO 열 개 사이트 · 케이알시스 엔터프라이즈로 바로 연결</td>
               </tr>
             </tbody>
           </table>
@@ -1687,12 +1688,16 @@
           <p>나라장터 39,002 + 벤처확인 25,964 + 메인비즈 18,389 + 이노비즈 15,881 + KOTRA 해외진출 4,769 + 창업보육 4,029 + 고비즈 221 + 직접 검증 103. 별도로 해외진출 한국기업 현지 법인 31,693건을 보유합니다. 업종과 지역으로 잘라 진단 대상 시장을 먼저 셉니다.</p>
         </div>
         <div class="notice">
+          <b>글로벌 중소기업 DB 39,874개사 · 21개국</b>
+          <p>해외 중소기업을 직접 수집·정제한 풀입니다. 연락처를 확보한 기업이 6,273곳, 그중 이메일이 확인된 곳이 3,249곳입니다. 국가와 업종으로 잘라 해외 영업 우선순위를 정합니다.</p>
+        </div>
+        <div class="notice">
           <b>수입 인콰이어리 40,230건 · 121개국</b>
           <p>실제 수입 문의 기록입니다. 화장품 3,120 · 식품 2,089 · 반도체·전자 1,487 · 건기식 1,093 · 의료·웰니스 752. 어느 나라에서 어떤 제품 문의가 오는지를 근거로 수출 우선순위를 잡습니다.</p>
         </div>
         <div class="notice">
-          <b>소상공인 상가업소 2,753,776곳 · 247개 업종</b>
-          <p>소상공인시장진흥공단 상가(상권)정보 기준입니다. KAMF와 함께 전국 17개 시·도를 순차 적재 중이며, 아직 '구축 완료'가 아닙니다. 지금 있는 것은 원본 규모와 업종 체계입니다.</p>
+          <b>매장 DB 3,184,227곳 — 국내 256개 지자체 + 해외 95개 도시</b>
+          <p>소상공인시장진흥공단 상가(상권)정보 2,753,778곳(247개 업종)에 해외 95개 도시 430,449곳을 더한 KAMF 디렉터리입니다. 2026-12-13 기준 적재를 마쳤고, 매장별 AI 응대는 사장님 동의 뒤에 열립니다.</p>
         </div>
       </div>
       <div class="fixed-line">
@@ -1877,12 +1882,12 @@
             <span class="case-no" aria-hidden="true">③</span>
           </div>
           <p class="case-field">글로벌 B2B 무역 · 소싱</p>
-          <h3>4개 업종 전용관을 세우고, 가격보다 서류를 먼저 봅니다</h3>
+          <h3>7개 업종 전용관을 세우고, 가격보다 서류를 먼저 봅니다</h3>
           <p class="case-where">AIDODO B2B 무인 데스크 · b2b.aidodo.kr</p>
-          <p class="case-lead">K-뷰티·반도체 부품소재·기능성 원료·헬스케어 4개 전용관으로 운영하는 무인 소싱 데스크입니다. 도착국 서류와 규제를 가격보다 먼저 대조하고, 문의는 시간대와 상관없이 영문으로 1차 응대합니다.</p>
+          <p class="case-lead">화장품(K-뷰티)·반도체 부품소재·기능성 원료·헬스케어·수출입 물류·제조·임가공·수출 인증 7개 전용관으로 운영하는 무인 소싱 데스크입니다. 도착국 서류와 규제를 가격보다 먼저 대조하고, 문의는 시간대와 상관없이 영문으로 1차 응대합니다.</p>
           <ul class="case-points">
-            <li><b>4개 전용관</b>화장품·반도체·원료 3개 관이 열려 있고, 헬스케어 관은 첫 화장품 선적 뒤 오픈하도록 준비해 두었습니다.</li>
-            <li><b>판크에 30년 무역·소싱 노하우 학습</b>4대 업종 규제와 서류, 체리피커·독점·외상 요구를 거르는 기준, 협상 가드레일을 학습자료로 등록해 24시간 응대에 씁니다.</li>
+            <li><b>7개 전용관</b>화장품·반도체·원료·헬스케어·물류·제조·인증 7개 관이 모두 열려 있고, 업종마다 필요한 서류 세트와 규제 경로를 따로 둡니다.</li>
+            <li><b>판크에 30년 무역·소싱 노하우 학습</b>7대 업종 규제와 서류, 체리피커·독점·외상 요구를 거르는 기준, 협상 가드레일을 학습자료로 등록해 24시간 응대에 씁니다.</li>
             <li><b>서류·규제 사전 대조</b>MoCRA·CPNP·CFS·CoA 같은 도착국 요구 서류를 가격 전에 확인하고, NCNDA(24개월) 없이는 도면·처방을 넘기지 않습니다.</li>
           </ul>
           <p class="case-foot"><a href="https://b2b.aidodo.kr/" target="_blank" rel="noopener">B2B 소싱 데스크 보기 ↗</a><span class="fn">첫 선적을 준비하는 단계로, 체결된 거래 실적과 성과 수치는 아직 없습니다.</span></p>
@@ -1949,13 +1954,14 @@
   <section class="section" id="run">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">진단 다음 · AIDODO 8개 사이트</p>
-        <h2>진단서에서 끝나지 않습니다.<br>여덟 개 사이트가 이어 받습니다</h2>
-        <p class="section-lead">aidodo.kr은 진단만 하는 사이트가 아니라 <strong>AIDODO 8개 사이트의 관문</strong>입니다. 같은 사람과 같은 엔진이 운영하는 일곱 사이트가 진단서 다음을 맡고, 대상과 역할이 겹치지 않게 나눠 두었습니다. 진단서 3쪽의 일 나누기 표가 그대로 도입 범위가 됩니다 — 도구를 사서 직접 운영할지(Cloud), 일을 통째로 맡길지(BPO), 해외 응대와 정산만 맡길지(B2B·Pay)를 진단 결과를 보고 고르시면 됩니다.</p>
+        <p class="eyebrow">진단 다음 · AIDODO 열 개 사이트</p>
+        <h2>진단서에서 끝나지 않습니다.<br>열 개 사이트가 이어 받습니다</h2>
+        <p class="section-lead">이 진단은 <strong>AIDODO 대표 허브(aidodo.kr)</strong>와 나머지 사이트로 이어집니다. 같은 사람과 같은 엔진이 운영하는 열 개 사이트가 진단서 다음을 맡고, 대상과 역할이 겹치지 않게 나눠 두었습니다. 진단서 3쪽의 일 나누기 표가 그대로 도입 범위가 됩니다 — 도구를 사서 직접 운영할지(Cloud), 일을 통째로 맡길지(BPO), 해외 응대와 정산만 맡길지(B2B·Pay)를 진단 결과를 보고 고르시면 됩니다.</p>
       </div>
 
       <ul class="run-plat">
-        <li class="is-now"><span class="rp-n">진단</span><span class="rp-t">AIDODO · 리노</span><span class="rp-d"><b>대상</b> 중소기업 대표 — 무료 자가진단 1분 → 4쪽 진단서($149) → 40·80·150만 원 신청</span><span class="rp-dom">aidodo.kr · 지금 보시는 사이트</span></li>
+        <li><span class="rp-n">허브</span><span class="rp-t">AIDODO 대표 허브</span><span class="rp-d"><b>대상</b> 열 개 사이트를 한 계정으로 — 목적별 안내·지식센터·통합 계정</span><span class="rp-dom">aidodo.kr</span></li>
+        <li class="is-now"><span class="rp-n">진단</span><span class="rp-t">AXC · 작가 리노</span><span class="rp-d"><b>대상</b> 중소기업 대표 — 무료 자가진단 1분 → 4쪽 진단서($149) → 40·80·150만 원 신청</span><span class="rp-dom">axc.aidodo.kr · 지금 보시는 사이트</span></li>
         <li><span class="rp-n">실행 ①</span><span class="rp-t">KR AX Cloud</span><span class="rp-d"><b>대상</b> 직접 운영할 사람이 있는 기업 — 회사 전용 테넌트에 AI 업무 시스템을 설치, 운영은 우리 직원</span><span class="rp-dom">cloud.aidodo.kr</span></li>
         <li><span class="rp-n">실행 ②</span><span class="rp-t">AI 아웃소싱 (BPO)</span><span class="rp-d"><b>대상</b> 사람을 늘리기 어려운 기업 — 콜센터·CS·재무·리서치를 통째로 위탁, 결과만 보고</span><span class="rp-dom">bpo.aidodo.kr</span></li>
         <li><span class="rp-n">실행 ③</span><span class="rp-t">B2B 글로벌 소싱</span><span class="rp-d"><b>대상</b> 해외 영업 조직이 없는 기업 — 바이어 발굴·수출입 서류·물류 수배</span><span class="rp-dom">b2b.aidodo.kr</span></li>
@@ -1963,6 +1969,7 @@
         <li><span class="rp-n">접점 ⑤</span><span class="rp-t">KAMF</span><span class="rp-d"><b>대상</b> 동네 매장·소상공인 — 손님이 매장을 찾는 접점(예약·안내·실방문 검증)·사장님 AI 매니저</span><span class="rp-dom">kamf.aidodo.kr</span></li>
         <li><span class="rp-n">접점 ⑥</span><span class="rp-t">AIDODO PRO</span><span class="rp-d"><b>대상</b> 전문가와 그를 찾는 사람 — PANC 분신이 24시간 1차 상담 (지금 실제 상담 가능 1명)</span><span class="rp-dom">pro.aidodo.kr</span></li>
         <li><span class="rp-n">기록 ⑦</span><span class="rp-t">AIDODO Showcase</span><span class="rp-d"><b>대상</b> 개인 — 메모 한 줄로 판단·일상을 기록. 지금은 브라우저 로컬 데모</span><span class="rp-dom">showcase.aidodo.kr</span></li>
+        <li><span class="rp-n">측정</span><span class="rp-t">AIDODO GEO</span><span class="rp-d"><b>대상</b> AI 검색에 나오려는 매장·기업 — ChatGPT·Gemini가 우리를 어떻게 읽는지 실측하고 llms.txt·JSON-LD·AI FAQ를 자동 생성</span><span class="rp-dom">geo.aidodo.kr</span></li>
       </ul>
 
       <div class="run-grid">
@@ -2028,9 +2035,9 @@
           <div class="ent-item"><p class="ei-n">PANC</p><p class="ei-d">AI 페르소나 명함 — 사람·사장님 ↔ 에이전시·기업. B2B 영업·전문가·제휴의 AI 사전 협상과 신뢰 신원 보증, 성향·권한 분리(PPR)</p></div>
           <div class="ent-item"><p class="ei-n">KAMF</p><p class="ei-d">매장 AI 매니저 — 손님 ↔ 매장. 예약·안내·실방문 검증(Verified by KAMF)·SNS/세무 비서</p></div>
           <div class="ent-item"><p class="ei-n">TRACE</p><p class="ei-d">승인·실행 기록 — 누가 무엇을 확정했는지 감사 로그로 남깁니다</p></div>
-          <div class="ent-item"><p class="ei-n">AI DODO</p><p class="ei-d">AX 에이전트 플랫폼 — 여덟 사이트의 진단·실행·정산을 돌리는 엔진</p></div>
+          <div class="ent-item"><p class="ei-n">AI DODO</p><p class="ei-d">AX 에이전트 플랫폼 — 열 사이트의 진단·실행·정산을 돌리는 엔진</p></div>
         </div>
-        <div class="ent-foot"><span>케이알시스 제품·구축 문의 · 02-1544-7668 · cs@krsys.net</span><a href="https://www.krsys.net" target="_blank" rel="noopener">www.krsys.net ↗</a></div>
+        <div class="ent-foot"><span>케이알시스 제품·구축 문의 · 02-1544-7668 · ydlee@krsys.net</span><a href="https://www.krsys.net" target="_blank" rel="noopener">www.krsys.net ↗</a></div>
       </div>
 
       <div class="table-wrap run-map">
@@ -2231,7 +2238,7 @@
           <ul>
             <li>계약서 해석, 세무, 해고·근로조건 같은 법적 판단</li>
             <li>재무제표·급여 명세·고객 명단·계약서 원본 취급</li>
-            <li>시스템 구축·개발·외주 용역 — 진단 범위 밖이며, 필요하면 아래 8개 사이트 지도(AIDODO 8개 사이트 · 케이알시스 제품)로 별도 협의합니다</li>
+            <li>시스템 구축·개발·외주 용역 — 진단 범위 밖이며, 필요하면 아래 열 개 사이트 지도(AIDODO 열 개 사이트 · 케이알시스 제품)로 별도 협의합니다</li>
             <li>성과 보장 — 진단은 판단 근거를 드리는 일입니다</li>
             <li>직원 개인정보 — 역할명(‘영업 담당’)으로만 받습니다</li>
             <li>법률·세무·노무 질문은 답하지 않고 범위 밖으로 남깁니다</li>
@@ -2420,7 +2427,7 @@
         </details>
         <details class="details">
           <summary>진단서를 받고 나면, 실제 구축까지 해 주나요?</summary>
-          <div class="body"><p>진단 상품 자체에는 구축·개발·운영이 포함되지 않습니다. 대신 같은 사람이 운영하는 <strong>AIDODO 8개 사이트</strong>가 함께 돌아가고 있어, 진단서의 일 나누기 표를 그대로 실행으로 옮길 수 있습니다 — 도구를 사서 직접 운영하려면 <a href="https://cloud.aidodo.kr/" target="_blank" rel="noopener">KR AX Cloud</a>, 일을 통째로 맡기려면 <a href="https://bpo.aidodo.kr/" target="_blank" rel="noopener">AI BPO</a>, 해외 응대는 <a href="https://b2b.aidodo.kr/" target="_blank" rel="noopener">B2B 소싱 데스크</a>, 정산은 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener">AIDODO Pay</a>입니다. 사내 구축이 필요하면 케이알시스 정식 제품(<strong>KR OFFICE · PANC · KAMF · TRACE · AI DODO</strong>) 트랙으로 별도 견적·계약합니다. 실행 범위·금액은 그 계약에서 확정합니다.</p></div>
+          <div class="body"><p>진단 상품 자체에는 구축·개발·운영이 포함되지 않습니다. 대신 같은 사람이 운영하는 <strong>AIDODO 열 개 사이트</strong>가 함께 돌아가고 있어, 진단서의 일 나누기 표를 그대로 실행으로 옮길 수 있습니다 — 도구를 사서 직접 운영하려면 <a href="https://cloud.aidodo.kr/" target="_blank" rel="noopener">KR AX Cloud</a>, 일을 통째로 맡기려면 <a href="https://bpo.aidodo.kr/" target="_blank" rel="noopener">AI BPO</a>, 해외 응대는 <a href="https://b2b.aidodo.kr/" target="_blank" rel="noopener">B2B 소싱 데스크</a>, 정산은 <a href="https://pay.aidodo.kr/" target="_blank" rel="noopener">AIDODO Pay</a>입니다. 사내 구축이 필요하면 케이알시스 정식 제품(<strong>KR OFFICE · PANC · KAMF · TRACE · AI DODO</strong>) 트랙으로 별도 견적·계약합니다. 실행 범위·금액은 그 계약에서 확정합니다.</p></div>
         </details>
       </div>
     </div>
@@ -2433,10 +2440,11 @@
 <nav class="eco" aria-labelledby="ecoSitesTitle">
   <div class="eco-head">
     <p class="eco-kicker" id="ecoSitesTitle">관련 사이트 · AIDODO 생태계</p>
-    <p class="eco-lead">같은 사람과 같은 엔진이 운영하는 여덟 개의 사이트입니다.</p>
+    <p class="eco-lead">같은 사람과 같은 엔진이 운영하는 열 개의 사이트입니다.</p>
   </div>
   <ul class="eco-grid">
-    <li><a class="eco-card is-current" href="https://aidodo.kr/" aria-current="page"><span class="eco-name">AIDODO · 작가 리노<span class="eco-tag">현재 사이트</span></span><span class="eco-role">관문 — 무료 자가진단 → 4쪽 진단서 → 실행 연결. 나머지 일곱 사이트로 가는 길</span><span class="eco-dom">aidodo.kr</span></a></li>
+    <li><a class="eco-card" href="https://aidodo.kr/"><span class="eco-name">AIDODO · 대표 허브</span><span class="eco-role">열 개 사이트를 한 계정으로 잇는 대표 허브 — 목적별 안내·지식센터</span><span class="eco-dom">aidodo.kr</span></a></li>
+    <li><a class="eco-card is-current" href="https://axc.aidodo.kr/" aria-current="page"><span class="eco-name">AXC · AX 경영진단<span class="eco-tag">현재 사이트</span></span><span class="eco-role">무료 자가진단 1분 → $149 4쪽 진단서 → 실행 연결. 작가 리노</span><span class="eco-dom">axc.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://pro.aidodo.kr/"><span class="eco-name">AIDODO PRO · 전문가 분신 마켓</span><span class="eco-role">전문가와 그를 찾는 사람 — PANC 분신이 24시간 1차 상담 (지금 실제 1명)</span><span class="eco-dom">pro.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://showcase.aidodo.kr/"><span class="eco-name">AIDODO Showcase · 생애·판단 기록</span><span class="eco-role">개인 기록 — 메모 한 줄로 판단·일상 정리 (지금은 로컬 데모)</span><span class="eco-dom">showcase.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://b2b.aidodo.kr/"><span class="eco-name">AIDODO B2B · 글로벌 트레이드</span><span class="eco-role">해외 영업이 없는 기업 — 바이어 발굴·수출입 서류·물류 수배</span><span class="eco-dom">b2b.aidodo.kr</span></a></li>
@@ -2444,6 +2452,7 @@
     <li><a class="eco-card" href="https://bpo.aidodo.kr/"><span class="eco-name">AIDODO AI 아웃소싱</span><span class="eco-role">운영까지 맡기는 기업 — 콜센터·CS·재무·리서치 위탁</span><span class="eco-dom">bpo.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://pay.aidodo.kr/"><span class="eco-name">AIDODO Pay · 비수탁 글로벌 결제·정산</span><span class="eco-role">해외 결제·정산이 필요한 기업 — 비수탁 라우팅, 자금은 보관하지 않음</span><span class="eco-dom">pay.aidodo.kr</span></a></li>
     <li><a class="eco-card" href="https://kamf.aidodo.kr/"><span class="eco-name">KAMF · 매장 AI 매니저</span><span class="eco-role">동네 매장·소상공인 — 손님·매장 접점(예약·안내·실방문 검증)</span><span class="eco-dom">kamf.aidodo.kr</span></a></li>
+    <li><a class="eco-card" href="https://geo.aidodo.kr/"><span class="eco-name">AIDODO GEO · AI 검색 진단</span><span class="eco-role">AI 검색이 우리를 어떻게 읽는지 실측 — llms.txt·JSON-LD 자동 생성</span><span class="eco-dom">geo.aidodo.kr</span></a></li>
   </ul>
 </nav>
 
@@ -2465,13 +2474,13 @@
         </div>
         <div class="foot-col">
           <b>바로가기</b>
-          <a href="https://aidodo.kr/">AIDODO 대표 허브 (8개 플랫폼)</a>
+          <a href="https://aidodo.kr/">AIDODO 대표 허브 (열 개 사이트)</a>
           <a href="/intake/">진단 설문 (12분)</a>
           <a href="#documents">필요 서류·준비물</a>
           <a href="#sample">진단서 견본</a>
           <a href="#cases">AX 사례</a>
           <a href="/directory/">B2B 디렉터리 (데이터)</a>
-          <a href="#run">8개 사이트 지도 · 실행 연결</a>
+          <a href="#run">열 개 사이트 지도 · 실행 연결</a>
           <a href="#pricing">상품·가격</a>
         </div>
       </div>
@@ -2658,5 +2667,6 @@
   }
 })();
 </script>
+<script>(function(){var s=document.querySelector('[data-lang-nav]');if(s)s.addEventListener('change',function(){location.href=s.value;});})();</script>
 </body>
 </html>

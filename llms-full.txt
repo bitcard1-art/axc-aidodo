@@ -16,7 +16,7 @@
 | 시작 가격 | 무료 소견 ₩0 → $149(약 20만 원대) 네 쪽 진단서 |
 | 납품 | 24시간 내 이메일 (국문·영문) |
 | 방식 | 온라인 전용. 사람이 방문하는 전면 진단은 별도 오프라인 트랙(2,000만 원) |
-| 실행 연결 | 진단 뒤 실행은 AIDODO 8개 사이트(본진·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)의 별도 계약 |
+| 실행 연결 | 진단 뒤 실행은 AIDODO 열 개 사이트(대표 허브·AXC·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase·GEO)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)의 별도 계약 |
 | 보증 | 납품 전 전액 환불, 납품 후 같은 내용 수정 1회 |
 | 고지 | 진단서 작성·상담·특강 진행은 AI가 하며 사람의 최종 검수를 거치지 않습니다 |
 
@@ -69,7 +69,7 @@ AI로 초안을 만드는 일은 이제 어렵지 않습니다. 멈추는 곳은
 - 해외 바이어 / Overseas buyers **32,379** — KOTRA 바이어정보(15155497, 기준일 2025-11-26) 원본 47,073행을 중복 제거·업종 분류. 국가코드 기준 **190개국**(국가 미상 23개사 별도). K-뷰티·건기식·의료/웰니스 타깃 **11,756**.
 - 국내 기업 / Korean companies **108,358** (유효 홈페이지 26,303 / live websites) — 나라장터 39,002 + 벤처확인 25,964 + 메인비즈 18,389 + 이노비즈 15,881 + KOTRA 해외진출 4,769 + 창업보육 4,029 + 고비즈 221 + 직접 검증 103. 해외진출 현지 법인 31,693 / overseas entities.
 - 수입 인콰이어리 / Import inquiries **40,230** (121개국 / countries).
-- 소상공인 상가업소 / Storefronts **2,753,776** — 상가(상권)정보(15083033), 247개 업종, KAMF와 17개 시·도 순차 적재 중 / being loaded province by province, not complete.
+- 소상공인 상가업소 / Storefronts **3,184,227** — 국내 256개 지자체 **2,753,778** + 해외 95개 도시 **430,449** (상가(상권)정보 15083033, 247개 업종). KAMF 디렉터리, 2026-12-13 적재 완료 / loaded as of 13 Dec 2026.
 - 연결 / Connects to: b2b.aidodo.kr · cloud.aidodo.kr · bpo.aidodo.kr · kamf.aidodo.kr
 
 ### 2-0-1. 공개 B2B 디렉터리 / Public B2B directory — https://aidodo.kr/directory/
@@ -162,7 +162,7 @@ AI 명함(https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw)에서 업무 하�
 - **AIDODO Pay** (https://pay.aidodo.kr/) — 비수탁 결제·정산 오케스트레이션. 자금의 수취·보관·환전·송금은 인허가 파트너가 수행합니다.
 - **AIDODO PRO · 전문가 분신 마켓** (https://pro.aidodo.kr/) — 검증된 전문가의 노하우가 PANC AI 분신이 되어 사람 고객과 고객의 AI 비서를 24시간 먼저 상담·사전 조율합니다. 상담 10분 단위·건당 과금, 자격·면허·경력 검증 후 게시, 5개국어·PWA.
 - **AIDODO Showcase · 생애·판단 기록** (https://showcase.aidodo.kr/) — 메모 한 줄을 남기면 태그·시간축으로 정리되고, 기록이 모이면 기업의 시장조사·우선 채용·먼저 겪은 사람의 경험으로 이어집니다. 5개국어·PWA.
-- **케이알시스 엔터프라이즈** — KR OFFICE(업무·결재) · PANC(AI 페르소나 명함) · KAMF(공식 챗봇) · TRACE(승인·실행 기록) · AI DODO(AX 에이전트 플랫폼). 2,000만 원 오프라인 트랙 뒤 사내 구축이 이어지며 별도 견적·계약입니다. 문의 1544-7668 · cs@krsys.net.
+- **케이알시스 엔터프라이즈** — KR OFFICE(업무·결재) · PANC(AI 페르소나 명함) · KAMF(공식 챗봇) · TRACE(승인·실행 기록) · AI DODO(AX 에이전트 플랫폼). 2,000만 원 오프라인 트랙 뒤 사내 구축이 이어지며 별도 견적·계약입니다. 문의 1544-7668 · ydlee@krsys.net.
 
 **EN** — Free one-line first take; $149 four-page brief in 24 hours; KRW 400,000 asynchronous deep-dive (all four axes, written only); KRW 800,000 launch package (deep-dive + 90-minute online workshop for up to four leaders + execution kit + two written pilot revisions); KRW 2,000,000 for a 60-minute live executive session (includes the KRW 400,000 diagnostic report); KRW 20,000,000 on-site diagnosis, scoped separately. KRW prices exclude VAT and are invoiced 50/50 with a tax invoice.
 
