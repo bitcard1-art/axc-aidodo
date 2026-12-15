@@ -1,5 +1,7 @@
 # AXC · 리노(Lino) — 실전 AX 컨설팅 (진단에서 실행까지) · axc.aidodo.kr
 
+> **운영** — AX 경영진단·클라우드 본부 (본부장 차수빈, 24년 차) · godori@aidodo.kr · 판크 명함 https://panc.krsys.net/c/cmxof678i00azds6zze3tceve — 작가 리노(Lino)는 이 진단 방법론과 저서의 저자입니다.
+
 > **이 사이트 · AXC** — https://axc.aidodo.kr (AX 경영진단·실전 AX 컨설팅 전용) · **대표 허브** https://aidodo.kr (AIDODO 열 개 사이트) · **통합 계정** https://cloud.aidodo.kr/account/
 
 
@@ -59,7 +61,7 @@ English: AI DODO serves two kinds of customer. **People** use ten sites (aidodo,
 - **KAMF** (https://kamf.aidodo.kr/) — 손님 ↔ 매장. 동네 매장·소상공인의 AI 매니저로 예약·안내·메뉴·주차 안내, 실방문·무조작 검증(Verified by KAMF), 사장님의 SNS·세무 비서를 맡습니다. **매장 화면은 프로토타입**이며, 검증 기록·예약·결제 내역은 실증 1호 매장(서울식당·옌 스파) 흐름을 화면으로 보여 주는 예시입니다.
 - **AIDODO PRO · 전문가 분신 마켓** (https://pro.aidodo.kr/) — 검증된 전문가의 노하우가 PANC AI 분신이 되어 사람 고객과 고객의 AI 비서를 24시간 먼저 상담·사전 조율합니다. 상담 10분 단위·건당 과금, 자격·면허·경력 검증 후 게시, 5개국어·PWA. 1호 실증은 리노($149).
 - **AIDODO Showcase · 생애·판단 기록** (https://showcase.aidodo.kr/) — 메모 한 줄을 남기면 태그·시간축으로 정리되고, 같은 기록이 모이면 기업의 시장조사·우선 채용·먼저 겪은 사람의 경험으로 이어집니다. 5개국어·PWA.
-- **케이알시스 엔터프라이즈** — **KR OFFICE**(업무·결재) · **PANC**(AI 페르소나 명함) · **KAMF**(공식 챗봇) · **TRACE**(승인·실행 기록) · **AI DODO**(AX 에이전트 플랫폼). 2,000만 원 오프라인 트랙 뒤 사내 구축이 이어지며, 별도 견적·계약입니다. 문의 1544-7668 · ydlee@krsys.net.
+- **케이알시스 엔터프라이즈** — **KR OFFICE**(업무·결재) · **PANC**(AI 페르소나 명함) · **KAMF**(공식 챗봇) · **TRACE**(승인·실행 기록) · **AI DODO**(AX 에이전트 플랫폼). 2,000만 원 오프라인 트랙 뒤 사내 구축이 이어지며, 별도 견적·계약입니다. 문의 1544-7668 · godori@aidodo.kr.
 
 ## 공개 B2B 디렉터리 — 사람과 AI가 같은 데이터를 봅니다 (https://aidodo.kr/directory/)
 
@@ -93,7 +95,7 @@ English: AI DODO serves two kinds of customer. **People** use ten sites (aidodo,
 
 ## 상품과 가격 (2026-12 기준, 부가세 별도)
 
-- **무료 소견 — ₩0.** AI 명함(https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw)에서 업무 하나를 말하면 첫 응답에 한 줄 진단을 드립니다. 결제 없음. 2분 37초 한국어·2분 41초 영어 맛보기 영상도 무료.
+- **무료 소견 — ₩0.** AI 명함(https://panc.krsys.net/c/cmxof678i00azds6zze3tceve)에서 업무 하나를 말하면 첫 응답에 한 줄 진단을 드립니다. 결제 없음. 2분 37초 한국어·2분 41초 영어 맛보기 영상도 무료.
 - **AX 경영진단 기본(1단계) — $149 (약 20만 원대).** 병목 1건 · 네 쪽 맞춤 진단서 · 24시간 내 이메일 납품 · 납품 전 전액 환불. 카드 결제는 Gumroad(https://bitcard.gumroad.com/l/lino-ai-triage)에서 USD로 이뤄지며, 같은 상품의 영문명은 *AI Workflow Triage Report for SMBs*입니다.
 - **비동기 AX 심화 리포트(2단계) — 40만 원.** 네 축 전체 진단 · 서류 1~3종 반영 · 통화 없이 서면 진행.
 - **AI 리노 런치 패키지(2단계) — 80만 원.** 40만 원 심화 리포트 전량 + AI 리노가 진행하는 실시간 온라인 워크숍 90분(임원·실무진 최대 4인) + 실행 키트 3종(복붙용 AI 지침 · 예외/결재선 원페이지 규칙표 · 직원 공유용 1장 안내문) + 2주 파일럿 서면 보정 2회.
@@ -157,7 +159,7 @@ English: AI DODO serves two kinds of customer. **People** use ten sites (aidodo,
 - 영문 견본 PDF: https://aidodo.kr/assets/lino-ax-sample-krsys-en.pdf
 - 80만 원 실행 키트 3종 견본: https://aidodo.kr/assets/lino-ax-kit-sample-800k.pdf
 - $149 결제(Gumroad): https://bitcard.gumroad.com/l/lino-ai-triage
-- AI 명함(24시간 1차 상담·조건 접수): https://panc.krsys.net/c/cmxb4crzj011d8pn7jvjchriw
+- AI 명함(24시간 1차 상담·조건 접수): https://panc.krsys.net/c/cmxof678i00azds6zze3tceve
 - 케이알시스: https://www.krsys.net
 - AIDODO Pay(비수탁 결제·정산 — 한국·홍콩 두 정산 엔티티): https://pay.aidodo.kr/
 - KR AX Cloud(전용 테넌트 SaaS — 영업 5단계·PPR·TRACE): https://cloud.aidodo.kr/
@@ -187,7 +189,7 @@ English: AI DODO serves two kinds of customer. **People** use ten sites (aidodo,
   - `aidodo_list_services` — 4개 플랫폼(aidodo·b2b·cloud·bpo) 서비스·패키지 가격(KRW/USD)·제공 범위·판크 명함 URL(읽기 전용)
   - `aidodo_get_requirements` — `lino_pro` 포함 10개 대상의 접수 항목·서류·체크리스트
   - `aidodo_submit_request` — 접수(접수번호 반환). 접수 원문에 `[AI Agent: 이름]`·`source: mcp-agent` 가 남아 사람이 구분합니다.
-  - `aidodo_check_status` — 확인 채널(ydlee@krsys.net · 02-1544-7668 · 판크 명함)과 SLA 안내. 접수 원장은 노출하지 않습니다.
+  - `aidodo_check_status` — 확인 채널(godori@aidodo.kr · 02-1544-7668 · 판크 명함)과 SLA 안내. 접수 원장은 노출하지 않습니다.
 - 가격(2026년 12월, 부가세 별도): 무료 소견 ₩0 · AX 경영진단 기본 $149(Gumroad 카드 결제) · 비동기 심화 40만 원 · 런치 패키지 80만 원 · 60분 경영진 특강 200만 원(런칭 2건 150만 원) · 오프라인 트랙 2,000만 원
 - 원칙: 접수는 '문의'이며 가격·일정·계약은 사람의 회신으로만 확정됩니다. 결제·계약은 MCP에서 이뤄지지 않습니다. 1차 회신은 KST 업무시간 30분 내. 진단서는 AI가 작성하며 사람의 최종 검수를 거치지 않는다는 고지가 포함됩니다.
 - English: AIDODO publishes an MCP server at https://b2b-aidodo-api.onrender.com/mcp (Streamable HTTP). AI assistants can read services and prices, fetch intake requirements, submit an inquiry on a person's behalf (case id returned, marked `[AI Agent: name]` / `source: mcp-agent`) and learn the follow-up channels. Submission is an inquiry only: price, schedule, contract and payment are confirmed by a human reply; no payment happens over MCP.
