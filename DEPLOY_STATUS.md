@@ -1,5 +1,13 @@
 # 배포·검증 기록 — axc.aidodo.kr (bitcard1-art/axc-aidodo)
 
+## 2026-12-15 — 운영 담당·문의 창구를 차수빈 본부장으로 (커밋 `7ee7234`)
+
+- **담당**: 차수빈 · **AX 경영진단·클라우드 본부장 (24년 차)** · 판크 명함 https://panc.krsys.net/c/cmxof678i00azds6zze3tceve · godori@aidodo.kr
+- **교체 범위**: 문의 메일 `ydlee@krsys.net` → `godori@aidodo.kr` 13개 파일(index·pro·intake·en·en/intake·mcp·directory·admin·404·terms·privacy·llms.txt·llms-full), 판크 명함 링크 9곳(Lino 카드 → 차수빈 카드, 라벨 「차수빈 본부장 AI 명함」), 푸터 「운영 책임 차수빈 — AX 경영진단·클라우드 본부장 (24년 차) · 판크 명함 · godori@aidodo.kr」(KO 5쪽·EN 2쪽), 개인정보 보호책임자(privacy·terms), llms.txt 운영 주체, `/en/`·`/en/intake/` 영문 운영 문구.
+- **유지**: 작가 리노(Lino) 저자·방법론·저서 소개, 「케이알시스 창업자이자 의장 이영도」 신뢰 표기, 대표 승인선 문구, 법적 사업자 정보(주식회사 케이알시스 · 대표이사 이영도 · 사업자등록번호 · 주소 · 대표전화).
+- **범위 제외**: `axc-aidodo/b2b/` 사본 18쪽 — 1조 담당 `b2b-aidodo` 데스크 콘텐츠의 복제본이라 이번 교체에서 제외(9쪽에 `ydlee@krsys.net`·이영도 운영 표기 잔존). B2B 본부(유진서 본부장) 교체가 `b2b-aidodo`에 반영된 뒤 재동기화하거나 `/b2b/` → `https://b2b.aidodo.kr/` 로 정리 필요.
+- **라이브 검증(2026-12-15)**: `/`·`/pro/`·`/intake/`·`/en/`·`/mcp/`·`/directory/`·`/privacy.html`·`/terms.html` × 1440×900·390×844 = **16회 로드 전부 200 · 콘솔 에러 0 · 페이지 가로 넘침 0px**. 본부장 이름·판크 링크 노출 확인, `ydlee@krsys.net` 잔존 0건(위 b2b 사본 제외), `godori@aidodo.kr` 전 페이지 노출.
+
 ## 2026-12-13 — AXC 전용 도메인 개설 (aidodo.kr 대표 허브 개편에 따른 분리)
 
 - **저장소**: `bitcard1-art/axc-aidodo` (public) · GitHub Pages `main` / root · CNAME `axc.aidodo.kr`.
