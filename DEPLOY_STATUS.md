@@ -6,6 +6,16 @@
 
 # 배포·검증 기록 — axc.aidodo.kr (bitcard1-art/axc-aidodo)
 
+## 2026-12-17 — 런칭가 종료 조건·$149 가격 조건 표기 (커밋 `7acd50c`)
+
+- **지적사항**: 특강 런칭가 150만 원의 잔여 건수·종료 조건 없음 / $149의 부가세·환율·환불 조건이 가격 옆에 없음.
+- **변경(KO·EN·약관·llms)**:
+  - 150만 원 특강 = 정가 200만 원 대비 **선착순 2건 한정**. 기간 제한 없음, 2건 접수 완료 시 종료되어 정가 200만 원. 구성 동일·부가세 별도·잔여 건수는 신청서 접수 회신에서 안내. 적용: `index.html` 가격 카드·오프라인 비교·FAQ(신규 질문)·JSON-LD, `pro/index.html` 히어로·카드·상품·신청서 선택·FAQ·JSON-LD, `intake/index.html`, `en/index.html`·`en/intake/index.html`·`llms.txt`·`llms-full.txt`.
+  - `$149` 가격 바로 옆(카드) — **부가세**: 해외 결제, Gumroad 결제 화면에 표시되는 세금 기준 · **환율**: 결제 시점 카드사·Gumroad 기준(원화 약 20만 원대는 참고) · **환불**: 납품(열람·다운로드) 전 전액, 납품 후 디지털 콘텐츠로 보아 제한(같은 내용 수정 1회). 가격 안내문·FAQ·JSON-LD·`terms.html` 제7조·`llms` 동일 반영.
+  - 가격 안내에 "금액은 진단·제안 기준이며 성과를 보장하지 않습니다" 문구 추가. 실제 사례와 설계 모델 구분은 유지.
+- **라이브 검증(2026-12-17 06:30 UTC)**: `/`·`/pro/`·`/intake/`·`/en/`·`/en/intake/` × 1440×900·390×844 = **10회 로드 전부 200 · 콘솔 에러 0 · 가로 넘침 0px**. 신규 문구 노출 확인(선착순 2건 한정·Gumroad 결제 화면 기준·환율·환불).
+- 스크린샷: `downloads/axc_geo_20261217/axc-home-pricing-cards-1440.png` · `-390.png` · `axc-home-pricing-note-1440.png` · `axc-pro-products-1440.png` · `axc-pro-products-390.png`
+
 ## 2026-12-15 — 운영 담당·문의 창구를 차수빈 본부장으로 (커밋 `7ee7234`)
 
 - **담당**: 차수빈 · **AX 경영진단·클라우드 본부장 (24년 차)** · 판크 명함 https://panc.krsys.net/c/cmxof678i00azds6zze3tceve · godori@aidodo.kr
