@@ -577,6 +577,8 @@
   .tier h3{margin:12px 0 0;font-size:18.5px;font-weight:750;letter-spacing:-0.03em;line-height:1.4;color:var(--navy);}
   .tier .price{margin:18px 0 2px;font-size:27px;font-weight:800;letter-spacing:-0.04em;color:var(--navy);line-height:1.2;}
   .tier .price small{display:block;font-size:12px;font-weight:600;color:var(--muted-2);letter-spacing:-0.005em;margin-top:6px;}
+  .tier .price-fine{margin:10px 0 0;font-size:11.5px;line-height:1.65;color:var(--muted-2);}
+  .tier .price-fine b{color:var(--slate);font-weight:650;}
   .tier ul{margin:18px 0 0;display:grid;gap:9px;}
   .tier li{position:relative;padding-left:17px;font-size:13.5px;color:var(--slate);line-height:1.62;}
   .tier li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:#CBD5E1;}
@@ -1249,7 +1251,8 @@
             "name": "AI Workflow Triage Report — four pages",
             "price": "149",
             "priceCurrency": "USD",
-            "description": "One workflow, four pages, emailed within 24 hours, full refund before delivery, one revision after. About KRW 200,000.",
+            "description": "One workflow, four pages, emailed within 24 hours. USD card payment on Gumroad; tax as shown at Gumroad checkout; FX at your card issuer's or Gumroad's rate on the payment date. Full refund before delivery (before you open or download), limited after delivery; one revision included. About KRW 200,000 (reference).",
+            "priceSpecification": {"@type": "PriceSpecification", "price": "149", "priceCurrency": "USD", "valueAddedTaxIncluded": false},
             "url": "https://bitcard.gumroad.com/l/lino-ai-triage",
             "availability": "https://schema.org/InStock"
           },
@@ -1286,7 +1289,7 @@
             "name": "60-minute live executive session (online)",
             "price": "2000000",
             "priceCurrency": "KRW",
-            "description": "60-minute live session for executives and leads, including the AX diagnostic report (KRW 400,000 value), led by Lino AI, recordable for internal training. VAT extra. Launch price for the first two bookings: KRW 1,500,000.",
+            "description": "60-minute live session for executives and leads, including the AX diagnostic report (KRW 400,000 value), led by Lino AI, recordable for internal training. VAT extra. Launch price KRW 1,500,000: first-come, limited to 2 bookings (no end date; ends when 2 are booked), regular KRW 2,000,000.",
             "priceSpecification": {
               "@type": "PriceSpecification",
               "price": "2000000",
@@ -1997,14 +2000,15 @@
           <span class="tier-flag">Start here</span>
           <p class="tier-step" style="margin-top:6px;">The brief · 24 hours</p>
           <h3>AI Workflow Triage Report</h3>
-          <p class="price">$149<small>≈ KRW 200,000 · card payment on Gumroad</small></p>
+          <p class="price">$149<small>≈ KRW 200,000 (reference) · Gumroad USD card payment</small></p>
+          <p class="price-fine"><b>VAT</b> charged in USD through Gumroad — tax as shown at Gumroad checkout (local VAT where applicable) · <b>FX</b> at your card issuer's or Gumroad's rate on the payment date · <b>Refund</b> full before delivery (before you open or download the report); limited after delivery · one revision included</p>
           <ul>
             <li>Four pages, built from your three answers</li>
             <li>Page 1 · The one-line verdict and the four situations you face</li>
             <li>Page 2 · Four-axis scorecard and the As-Is to To-Be flow</li>
             <li>Page 3 · Five-step human/AI split and the approval gates where AI stops</li>
             <li>Page 4 · Copy-paste AI rules and a 2-week pilot plan</li>
-            <li>Emailed within 24 hours · full refund before delivery</li>
+            <li>Emailed within 24 hours · full refund before delivery; limited after you open or download it · one revision included</li>
           </ul>
           <div class="tier-cta">
             <a class="btn btn-primary btn-block" href="https://bitcard.gumroad.com/l/lino-ai-triage" target="_blank" rel="noopener">Get the report on Gumroad</a>
@@ -2036,14 +2040,14 @@
             <li><strong>Ready-to-use Execution Kit (3 deliverables)</strong> — copy-paste AI rules for those two workflows, a 1-page exception &amp; approval matrix, a 1-page staff rollout memo</li>
             <li><strong>2 written pilot revisions during the 2-week rollout</strong> — send a question by email or the PANC card and the rules are corrected in writing</li>
             <li>100% led by Lino AI. In-person or founder-led consulting is only in the KRW 20,000,000 offline track</li>
-            <li>60-minute live team session for the wider team: KRW 2,000,000 — <strong>includes the Asynchronous AX Diagnostic Report (KRW 400,000 value)</strong></li>
+            <li>60-minute live team session for the wider team: KRW 2,000,000 — <strong>includes the Asynchronous AX Diagnostic Report (KRW 400,000 value)</strong>. Launch price <strong>KRW 1,500,000</strong>, first-come and limited to 2 bookings (no end date; ends when 2 are booked, then back to KRW 2,000,000), VAT extra</li>
           </ul>
           <div class="tier-cta"><a class="btn btn-outline btn-block" href="https://bitcard.gumroad.com/l/lino-ai-triage" target="_blank" rel="noopener">Start from the $149 brief</a></div>
         </article>
       </div>
 
       <p class="price-note"><strong>No-cost first take.</strong> Describe one workflow on the <a href="https://panc.krsys.net/c/cmxof678i00azds6zze3tceve" target="_blank" rel="noopener" style="color:var(--slate);">AI card</a>, at any hour, and the first reply carries a one-line diagnosis before you buy anything.<br>
-      The $149 report is charged in USD by Gumroad and can be paid in your own currency at checkout. KRW engagements are invoiced in Korea, VAT extra, 50% on start and 50% on delivery, with a tax invoice. An on-site diagnosis in Korea — a day with the leadership team — starts at KRW 20,000,000, scoped separately. Nothing here is an estimate of what AI will save you: no figure appears unless it was measured.</p>
+      The $149 report is charged in USD by Gumroad and can be paid in your own currency at checkout — tax is shown at Gumroad checkout (local VAT where applicable) and the KRW figure is only a reference at your card issuer's or Gumroad's exchange rate on the payment date. Refund: full before delivery (before you open or download the report); after delivery the report is treated as delivered digital content and refunds are limited, with one revision on the same content included. The KRW 1,500,000 launch price for the 60-minute live session is first-come and limited to 2 bookings (no end date; ends when 2 are booked), then returns to KRW 2,000,000; VAT extra. KRW engagements are invoiced in Korea, VAT extra, 50% on start and 50% on delivery, with a tax invoice. An on-site diagnosis in Korea — a day with the leadership team — starts at KRW 20,000,000, scoped separately. All figures are diagnostic and proposal benchmarks, not a guarantee of outcomes: no figure appears unless it was measured.</p>
 
       <div class="docs-block" id="documents">
         <div class="docs-head">
@@ -2129,11 +2133,11 @@
         </div>
         <div class="notice">
           <b>Full refund before delivery</b>
-          <p>Ask before the brief is delivered and you get a full refund. After delivery, one free revision if we misread your inputs; no change-of-mind refunds. The same terms are on the Gumroad listing.</p>
+          <p>Ask before the brief is delivered (before you open or download it) and you get a full refund. After delivery the report is delivered digital content: one free revision if we misread your inputs; no change-of-mind refunds. The same terms are on the Gumroad listing.</p>
         </div>
         <div class="notice">
           <b>Billing</b>
-          <p>$149 is charged by Gumroad in USD, in your currency at checkout. KRW engagements are invoiced in Korea, VAT extra, 50% on start and 50% on delivery. No subscription, nothing recurring.</p>
+          <p>$149 is charged by Gumroad in USD, in your currency at checkout; tax is shown at Gumroad checkout, and the KRW figure is a reference at your card issuer's or Gumroad's exchange rate on the payment date. KRW engagements are invoiced in Korea, VAT extra, 50% on start and 50% on delivery. No subscription, nothing recurring.</p>
         </div>
         <div class="notice">
           <b>Recording and materials</b>
@@ -2277,8 +2281,8 @@
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Questions before you pay</p>
-        <h2>Six things worth checking first</h2>
-        <p class="section-lead">Price, turnaround, AI authorship, industry fit, refunds — and what happens after the brief.</p>
+        <h2>Seven things worth checking first</h2>
+        <p class="section-lead">Price, the launch condition, turnaround, AI authorship, industry fit, refunds — and what happens after the brief.</p>
       </div>
       <div class="faq-list">
         <details class="details">
@@ -2299,7 +2303,11 @@
         </details>
         <details class="details">
           <summary>What is the refund policy?</summary>
-          <div class="body"><p>Full refund before the report is delivered. After delivery, one revision on the same content is included. The on-site track where a person visits your company is separate (KRW 20,000,000); many clients start with the $149 brief and decide on that later.</p></div>
+          <div class="body"><p>Full refund before the report is delivered (before you open or download it). After delivery the report is treated as delivered digital content, so refunds are limited; one revision on the same content is included. The $149 report is charged by Gumroad in USD — tax as shown at Gumroad checkout, and the KRW figure is a reference at your card issuer's or Gumroad's exchange rate on the payment date; Gumroad's payment and refund process also applies. The on-site track where a person visits your company is separate (KRW 20,000,000); many clients start with the $149 brief and decide on that later.</p></div>
+        </details>
+        <details class="details">
+          <summary>How long does the KRW 1,500,000 launch price last?</summary>
+          <div class="body"><p>The 60-minute live executive session is KRW 2,000,000 at the regular price. The launch price of <strong>KRW 1,500,000 is first-come, limited to 2 bookings</strong> — there is no end date, and it ends when two bookings are accepted, returning to KRW 2,000,000. The scope is the same as the regular price (including the AX diagnostic report, KRW 400,000 value). VAT extra; remaining seats are confirmed in the reply to your request.</p></div>
         </details>
         <details class="details">
           <summary>Once I have the brief, can you also build it?</summary>

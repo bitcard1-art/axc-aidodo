@@ -116,7 +116,7 @@ aidodo.kr은 AI DODO 플랫폼의 온라인 AX 컨설팅 접점입니다. AI DOD
 
 ## 3. 상품·가격·기간 / Products, prices, turnaround
 
-모든 원화 금액은 부가세(VAT) 별도, 세금계산서 발행, 선금 50% · 잔금 50%입니다. 달러 결제는 Gumroad를 통한 카드 결제입니다.
+모든 원화 금액은 부가세(VAT) 별도, 세금계산서 발행, 선금 50% · 잔금 50%입니다. 달러 결제($149)는 Gumroad를 통한 USD 카드 결제이며, 세금은 Gumroad 결제 화면에 표시되는 기준, 원화 환산은 결제 시점 카드사·Gumroad 환율 기준입니다. 아래 금액은 진단·제안 기준이며 성과를 보장하지 않습니다.
 
 ### 3-1. 무료 소견 — ₩0
 AI 명함(https://panc.krsys.net/c/cmxof678i00azds6zze3tceve)에서 업무 하나를 말하면 첫 응답에 한 줄 진단을 드립니다. 24시간 응대이며 결제가 없습니다. 2분 37초 한국어·2분 41초 영어 맛보기 영상도 무료로 볼 수 있습니다.
@@ -124,8 +124,9 @@ AI 명함(https://panc.krsys.net/c/cmxof678i00azds6zze3tceve)에서 업무 하�
 ### 3-2. AX 경영진단 기본 — $149 (약 20만 원대) · 24시간
 - 병목 1건 · **네 쪽 맞춤 진단서**
 - 일 나누기 표, 내일 해 볼 한 건, 직원에게 건넬 첫 말, 2주 뒤 확인할 질문
-- 이메일 납품 · 납품 전 전액 환불
+- 이메일 납품 · 납품(열람·다운로드) 전 전액 환불, 납품 후 환불 제한(같은 내용 수정 1회 포함)
 - 결제: https://bitcard.gumroad.com/l/lino-ai-triage (USD, Gumroad 카드 결제)
+- 가격 조건: 부가세는 Gumroad 결제 화면에 표시되는 세금 기준 · 환율은 결제 시점 카드사·Gumroad 기준(약 20만 원대 표시는 참고)
 - 영문 상품명: *AI Workflow Triage Report for SMBs* — 해외·영문 SMB 대상 같은 상품
 - 준비물: 진단 설문(4단계, 약 12분)만. 서류 첨부 없음. 설문이 부담되면 업종·규모·멈추는 업무 3문항으로도 가능
 
@@ -141,7 +142,8 @@ AI 명함(https://panc.krsys.net/c/cmxof678i00azds6zze3tceve)에서 업무 하�
 - **2주 파일럿 서면 보정 2회** — 실제 적용 중 이메일·AI 명함으로 2회 질의하면 지침을 서면으로 수정
 - 영도 님 직접 미팅 없이 AI 리노가 진행합니다. 대면 출장·창업자 직접 자문은 2,000만 원 오프라인 트랙입니다
 
-### 3-5. 60분 온라인 경영진 라이브 특강 — 200만 원 (런칭 2건 150만 원)
+### 3-5. 60분 온라인 경영진 라이브 특강 — 200만 원 (선착순 2건 한정 150만 원)
+- 정가 200만 원 대비 런칭가 · **선착순 2건 한정**(기간 제한 없음, 2건 접수 완료 시 종료되어 정가 200만 원) · 구성 동일 · 부가세 별도 · 잔여 건수는 신청서 접수 회신에서 안내
 - 경영진·임원 대상 60분 라이브
 - **AX 심화 진단보고서(40만 원 상당) 포함** — 강의 전에 진단서를 먼저 받고, 강의는 그 진단을 기준으로 진행
 - 진단 문항이 강연의 질문과 동일
@@ -165,7 +167,7 @@ AI 명함(https://panc.krsys.net/c/cmxof678i00azds6zze3tceve)에서 업무 하�
 - **AIDODO Showcase · 생애·판단 기록** (https://showcase.aidodo.kr/) — 메모 한 줄을 남기면 태그·시간축으로 정리되고, 기록이 모이면 기업의 시장조사·우선 채용·먼저 겪은 사람의 경험으로 이어집니다. 5개국어·PWA.
 - **케이알시스 엔터프라이즈** — KR OFFICE(업무·결재) · PANC(AI 페르소나 명함) · KAMF(공식 챗봇) · TRACE(승인·실행 기록) · AI DODO(AX 에이전트 플랫폼). 2,000만 원 오프라인 트랙 뒤 사내 구축이 이어지며 별도 견적·계약입니다. 문의 1544-7668 · godori@aidodo.kr.
 
-**EN** — Free one-line first take; $149 four-page brief in 24 hours; KRW 400,000 asynchronous deep-dive (all four axes, written only); KRW 800,000 launch package (deep-dive + 90-minute online workshop for up to four leaders + execution kit + two written pilot revisions); KRW 2,000,000 for a 60-minute live executive session (includes the KRW 400,000 diagnostic report); KRW 20,000,000 on-site diagnosis, scoped separately. KRW prices exclude VAT and are invoiced 50/50 with a tax invoice.
+**EN** — Free one-line first take; $149 four-page brief in 24 hours (USD card payment on Gumroad; tax as shown at Gumroad checkout; FX at your card issuer's or Gumroad's rate on the payment date; full refund before delivery — before you open or download — and limited after delivery, one revision included); KRW 400,000 asynchronous deep-dive (all four axes, written only); KRW 800,000 launch package (deep-dive + 90-minute online workshop for up to four leaders + execution kit + two written pilot revisions); KRW 2,000,000 for a 60-minute live executive session (launch price KRW 1,500,000, first-come limited to 2 bookings, no end date, ends when 2 are booked; includes the KRW 400,000 diagnostic report); KRW 20,000,000 on-site diagnosis, scoped separately. KRW prices exclude VAT and are invoiced 50/50 with a tax invoice. All figures are diagnostic and proposal benchmarks, not a guarantee of outcomes.
 
 ---
 
@@ -291,7 +293,7 @@ aidodo.kr의 `#cases` 섹션(https://aidodo.kr/#cases)은 두 종류를 **명시
 
 1. **무료 소견** — AI 명함에서 업무 하나를 말합니다. 첫 응답에 한 줄 진단이 옵니다. 결제 없음.
 2. **설문** — 국문 https://aidodo.kr/intake/ (약 12분), 영문 https://aidodo.kr/en/intake/. 회사·조직 기본 정보, 가장 자주 멈추는 업무 1건, 네 축 정밀 체크, 희망 진단 범위.
-3. **결제** — $149는 Gumroad 카드 결제, 원화 상품은 세금계산서·선금 50%.
+3. **결제** — $149는 Gumroad USD 카드 결제(세금은 Gumroad 결제 화면 기준, 환율은 결제 시점 카드사·Gumroad 기준), 원화 상품은 세금계산서·선금 50%.
 4. **납품** — 24시간 내 이메일로 네 쪽 PDF. 심화·패키지·특강은 범위 확정 후 일정 협의.
 5. **보정** — 납품 후 같은 내용에 한해 수정 1회. 80만 원 패키지는 2주 파일럿 서면 보정 2회 포함.
 
@@ -301,13 +303,14 @@ aidodo.kr의 `#cases` 섹션(https://aidodo.kr/#cases)은 두 종류를 **명시
 
 ## 10. 환불과 계약 조건 / Refund and terms
 
-- **$149**: 진단서를 받기 전이라면 **전액 환불**. 납품 후에는 같은 내용에 한해 수정 1회.
+- **$149**: 납품(열람·다운로드) 전이라면 **전액 환불**. 납품 후에는 디지털 콘텐츠로 보아 환불이 제한되며, 같은 내용에 한해 수정 1회를 포함합니다. 결제는 Gumroad USD 카드 결제로 Gumroad의 결제·환불 절차가 함께 적용되며, 세금은 Gumroad 결제 화면 표시 기준, 원화 환산은 결제 시점 카드사·Gumroad 환율 기준입니다.
+- **150만 원 런칭 특강**: 정가 200만 원, 선착순 2건 한정(기간 제한 없음 · 2건 접수 완료 시 종료) · 부가세 별도.
 - 원화 상품: 부가세 별도, 세금계산서 발행, 선금 50% · 잔금 50%.
 - 특강 녹화: 사내 교육 목적만. 외부 공개·재배포·재판매 불가.
 - 제출 자료: 진단 목적 외 사용 없음, 요청 시 파기. 직원은 역할명(‘영업 담당’)으로만 받습니다.
 - 가격과 구성은 상담에서 최종 확인합니다.
 
-**EN** — Full refund before delivery of the $149 report; one revision afterwards. KRW engagements: VAT extra, tax invoice, 50/50. Recordings are internal-training only. Materials are used for the diagnosis only and destroyed on request.
+**EN** — Full refund before delivery (before you open or download) of the $149 report; after delivery it is treated as delivered digital content and refunds are limited, one revision included. $149 is charged in USD by Gumroad; tax as shown at Gumroad checkout; FX at your card issuer's or Gumroad's rate on the payment date; Gumroad's payment and refund process also applies. The KRW 1,500,000 launch price for the 60-minute live session is first-come, limited to 2 bookings (no end date; ends when 2 are booked). KRW engagements: VAT extra, tax invoice, 50/50. Recordings are internal-training only. Materials are used for the diagnosis only and destroyed on request.
 
 ---
 
@@ -330,8 +333,8 @@ aidodo.kr의 `#cases` 섹션(https://aidodo.kr/#cases)은 두 종류를 **명시
 *EN: Any SMB where the owner can name one workflow that keeps stalling.*
 
 **Q5. 환불되나요?**
-납품 전이면 전액 환불합니다. 납품 후에는 같은 내용에 한해 수정 1회를 포함합니다.
-*EN: Full refund before delivery; one revision after.*
+$149 진단서는 납품(열람·다운로드) 전이면 전액 환불합니다. 납품 후에는 디지털 콘텐츠로 보아 환불이 제한되며, 같은 내용에 한해 수정 1회를 포함합니다.
+*EN: Full refund before delivery (before you open or download); after delivery refunds are limited, with one revision included.*
 
 **Q6. 사람 컨설팅이나 오프라인 방문과 무엇이 다른가요?**
 온라인은 대화와 문서로 네 축 점검과 일 나누기 표를 먼저 확인합니다. 현장 확인과 임원 인터뷰가 꼭 필요한 부분은 오프라인 트랙(2,000만 원)으로 넘깁니다. $149로 방향을 먼저 확인한 뒤 오프라인을 결정하셔도 됩니다.
@@ -350,8 +353,8 @@ AI 명함(https://panc.krsys.net/c/cmxof678i00azds6zze3tceve)에서 업무 하�
 *EN: Yes — the English edition is the same product at $149 on Gumroad.*
 
 **Q10. 결제·세금계산서는 어떻게 되나요?**
-$149는 Gumroad에서 USD 카드 결제, 현지 통화 결제가 가능합니다. 원화 상품은 부가세 별도, 세금계산서 발행, 선금 50%·잔금 50%입니다.
-*EN: USD by card on Gumroad; KRW invoiced with VAT extra, 50/50.*
+$149는 Gumroad에서 USD 카드 결제, 현지 통화 결제가 가능합니다. 세금은 Gumroad 결제 화면에 표시되는 기준, 원화 환산은 결제 시점 카드사·Gumroad 환율 기준입니다. 원화 상품은 부가세 별도, 세금계산서 발행, 선금 50%·잔금 50%입니다. 150만 원 특강 런칭가는 선착순 2건 한정(기간 제한 없음 · 2건 접수 완료 시 종료 · 정가 200만 원)입니다.
+*EN: USD by card on Gumroad (tax as shown at checkout; FX at card issuer or Gumroad rate on payment date); KRW invoiced with VAT extra, 50/50; the KRW 1.5M session launch price is first-come, limited to 2 bookings.*
 
 ---
 
