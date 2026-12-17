@@ -1071,7 +1071,7 @@
     *{transition:none !important;}
   }
   /* ============================================================
-     2026-12-17 — 좌측 테마 레일(264px) · 모바일 ☰ 서랍
+     2026-12-17 — 좌측 테마 레일(264px) · 전 화면 ☰ 서랍(데스크톱도 기본 접힘)
      aidodo.kr · b2b.aidodo.kr · bpo.aidodo.kr와 같은 문법.
      상단 메뉴 12개를 레일로 옮기고, 헤더에는 ☰ · 로고 · 🌐 KO · 통합 계정 · CTA만 남긴다.
      레일 라벨은 KO/EN을 한 줄에 같이 적는다 — /en/은 별도 문서라 사전이 두 벌이 되지 않게.
@@ -1143,7 +1143,7 @@
   .rail-veil{position:fixed;inset:0;background:rgba(11,18,32,.48);z-index:94;}
   .rail-veil[hidden]{display:none;}
   .rail-toggle{
-    display:none;appearance:none;width:38px;height:38px;flex:0 0 auto;border:1px solid var(--line);
+    display:inline-flex;appearance:none;width:38px;height:38px;flex:0 0 auto;border:1px solid var(--line);
     border-radius:10px;background:#fff;color:var(--navy);cursor:pointer;align-items:center;justify-content:center;padding:0;
   }
   .rail-toggle:hover{border-color:#C9D2DE;background:var(--soft);}
@@ -1156,44 +1156,28 @@
   /* 앵커가 헤더에 가리지 않게 — main(#top)은 sticky 헤더만큼 띄운다 */
   .docs-block[id]{scroll-margin-top:84px;}
   main[id]{scroll-margin-top:66px;}
-  /* 데스크톱 — 레일 고정, 본문은 그만큼 오른쪽에서 시작 */
+  /* 2026-12-17 — 레일은 모든 화면 폭에서 '접힘'이 기본.
+     데스크톱에서도 본문은 전체 폭으로 시작하고, 좌측 상단 ☰ 를 눌러야 왼쪽에서 서랍으로 열린다.
+     b2b.aidodo.kr · bpo.aidodo.kr · cloud.aidodo.kr 과 같은 문법. */
+  .axc-rail{
+    left:-320px;width:min(300px,86vw);transition:left .22s ease;
+    box-shadow:0 24px 60px -28px rgba(15,23,42,.5);visibility:hidden;
+  }
+  @media (min-width:1120px){ .axc-rail{width:264px;} }
+  body.rail-open .axc-rail{left:0;visibility:visible;}
+  body.rail-open{overflow:hidden;}
+  .axc-rail .rail-x{display:inline-flex;align-items:center;justify-content:center;}
+  /* 서랍이 열린 동안 헤더의 backdrop-filter 레이어를 끈다 */
+  body.rail-open .site-header{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff;}
+  /* 계정 위젯은 shadow root 안에서 visibility 를 되살리므로 display 로 가린다 */
+  body.rail-open #aidodoAccount{display:none;}
+  /* 넓은 화면 — 상단 한 줄: ☰ · 로고 · (오른쪽) 🌐 KO · 계정 · 24시간 AI 명함 */
   @media (min-width:1120px){
-    body.has-rail{padding-left:264px;}
-    body.has-rail .site-header .brand{display:none;}
+    body.has-rail .nav-inner{gap:14px;}
   }
-  /* 레일이 264px를 쓰므로 본문 폭이 1080px 이하가 되는 구간(1120~1299px)은
-     기존 1080px 이하 규칙과 같은 배치를 쓴다. */
-  @media (min-width:1120px) and (max-width:1299px){
-    .hero-grid{grid-template-columns:1fr;gap:40px;padding:64px 28px 72px;}
-    .hero-lead{max-width:46em;}
-    .hero-video{max-width:680px;}
-    .hero-facts{max-width:680px;}
-    .axis-grid{grid-template-columns:repeat(2,1fr);}
-    .ladder{grid-template-columns:repeat(2,1fr);}
-    .case-grid{grid-template-columns:repeat(2,1fr);}
-    .books{grid-template-columns:1fr 1fr;}
-    .architect{grid-template-columns:1fr;gap:32px;}
-    .portrait{max-width:420px;}
-    .patents{grid-template-columns:1fr;gap:20px;}
-    .check-grid{grid-template-columns:1fr;gap:26px;}
-    .docs-grid{grid-template-columns:1fr 1fr;}
-    .doc-mask{grid-column:1 / -1;}
-    .run-plat{grid-template-columns:repeat(3,minmax(0,1fr));}
-    .ent-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
-    .eco-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
-  }
-  /* 모바일·태블릿 — 레일은 ☰ 서랍 */
+  /* 좁은 화면 — 헤더 여백만 줄인다(레일 동작은 위의 공통 규칙) */
   @media (max-width:1119px){
     body.has-rail .nav-inner{padding:0 14px;gap:9px;}
-    .rail-toggle{display:inline-flex;}
-    .axc-rail{left:-320px;width:min(300px,86vw);transition:left .22s ease;box-shadow:0 24px 60px -28px rgba(15,23,42,.5);visibility:hidden;}
-    body.rail-open .axc-rail{left:0;visibility:visible;}
-    body.rail-open{overflow:hidden;}
-    .axc-rail .rail-x{display:inline-flex;align-items:center;justify-content:center;}
-    /* 서랍이 열린 동안 헤더의 backdrop-filter 레이어를 끈다 */
-    body.rail-open .site-header{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff;}
-    /* 계정 위젯은 shadow root 안에서 visibility 를 되살리므로 display 로 가린다 */
-    body.rail-open #aidodoAccount{display:none;}
   }
   @media (prefers-reduced-motion:reduce){
     .axc-rail{transition:none;}
@@ -1543,7 +1527,7 @@
 </head>
 <body class="has-rail">
 
-<!-- 좌측 테마 레일 — 진단 안내 · 상품·가격 · 신청·문의 · 다른 플랫폼. 모바일에서는 ☰ 서랍 -->
+<!-- 좌측 테마 레일 — 진단 안내 · 상품·가격 · 신청·문의 · 다른 플랫폼. 모든 화면에서 ☰ 서랍(기본 접힘) -->
 <aside class="axc-rail" id="axcRail" aria-label="AXC 메뉴 · AXC menu">
   <div class="rail-top">
     <a class="rail-brand" href="#top" aria-label="AIDODO AXC — 홈 · home">
@@ -2847,7 +2831,7 @@
 </script>
 
 <script>
-/* 좌측 테마 레일 — 모바일 ☰ 서랍 · 스크롤 위치에 따른 활성 메뉴. 2026-12-17 */
+/* 좌측 테마 레일 — 전 화면 ☰ 서랍(데스크톱도 기본 접힘) · 스크롤 위치에 따른 활성 메뉴. 2026-12-17 */
 (function(){
   "use strict";
   var body = document.body;
@@ -2868,22 +2852,18 @@
     body.classList.add("rail-open");
     sync();
     var first = rail.querySelector('.rail-a[aria-current="true"]') || rail.querySelector(".rail-a");
-    if (first && window.innerWidth < 1120) { try { first.focus({ preventScroll: true }); } catch (e) {} }
+    if (first) { try { first.focus({ preventScroll: true }); } catch (e) {} }
   }
   function closeRail(){ body.classList.remove("rail-open"); sync(); }
 
   toggles.forEach(function(b){ b.addEventListener("click", function(){ isOpen() ? closeRail() : openRail(); }); });
   closers.forEach(function(b){ b.addEventListener("click", closeRail); });
   document.addEventListener("keydown", function(e){ if (e.key === "Escape" && isOpen()) closeRail(); });
-  /* 서랍에서 메뉴를 누르면 닫는다 — 같은 페이지 안 앵커도 포함 */
+  /* 서랍에서 메뉴를 누르면 닫는다 — 같은 페이지 안 앵커도 포함(데스크톱도 동일) */
   rail.addEventListener("click", function(e){
     var a = e.target && e.target.closest ? e.target.closest("a") : null;
-    if (a && window.innerWidth < 1120) closeRail();
+    if (a) closeRail();
   });
-  var mq = window.matchMedia("(min-width:1120px)");
-  var onChange = function(){ if (mq.matches) closeRail(); };
-  if (mq.addEventListener) mq.addEventListener("change", onChange);
-  else if (mq.addListener) mq.addListener(onChange);
   sync();
 
   /* ---------- 스크롤 활성 메뉴 ---------- */
