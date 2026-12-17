@@ -6,6 +6,15 @@
 
 # 배포·검증 기록 — axc.aidodo.kr (bitcard1-art/axc-aidodo)
 
+## 2026-12-17 — 좌측 레일 전 화면 ☰ 접힘형 통일 (커밋 `ad6a4fb`)
+
+- **요청**: 좌측 사이드메뉴가 1120px 이상에서 고정 노출되던 것을 **데스크톱에서도 기본 접힘 + 좌측 상단 ☰ 클릭 시 서랍**으로 바꾸고, 본문이 전체 폭으로 보이게.
+- **변경(KO `index.html` · EN `en/index.html`)**: `.axc-rail`을 폭과 무관하게 off-canvas(`left:-320px`, 데스크톱 264px · 모바일 `min(300px,86vw)`)로 두고 `body.rail-open`일 때만 `left:0` — `b2b·bpo·cloud.aidodo.kr`와 같은 문법. `.rail-toggle`(☰)을 전 폭에서 노출, `.rail-x`(✕)도 전 폭 노출. `body.has-rail{padding-left:264px}`와 1120px 이상 `.brand` 숨김을 삭제해 헤더는 `☰ · 로고 · (오른쪽) 🌐 KO · 계정 · 24시간 AI 명함` 한 줄. 레일이 264px를 쓰던 시절의 1120~1299px 전용 배치(히어로 1단)도 삭제 — 본문이 전체 폭이 되어 1081px 이상 기본 배치를 그대로 쓴다.
+- **동작**: 메뉴 클릭(앵커 이동 후 자동 닫힘) · 베일 클릭 · ✕ · ESC 모두 전 폭에서 닫힘. 열릴 때 `aria-expanded=true`, 베일·본문 스크롤 잠금, 헤더 backdrop-filter 해제, 통합계정 위젯 숨김.
+- **유지**: 4개 테마군 15개 메뉴(진단 안내·상품·가격·신청·문의·다른 플랫폼 10개 칩), 레일 하단 진단 설문 CTA(`/intake/`·EN `/en/intake/`), KO/EN 전환(`/`·`/en/`), 10문항 자가진단, 사례 필터(전체 6/실제 운영 3), 판크 AI 명함 링크, 통합 계정·CS 챗봇. no-JS는 `<noscript>`로 기존 상단 메뉴 복원.
+- **라이브 검증(2026-12-17 21:11 UTC+7)**: `/`·`/en/` × 1440×900 · 1152×900 · 390×844 = **6회 로드 전부 200 · 콘솔 에러 0 · 페이지 에러 0 · 가로 넘침 0px**. 기본 상태 레일 `visibility:hidden`·`left:-320`·`body padding-left:0px`·본문 left 0, ☰ 후 264/300px 드로어 `left:0`, ✕·ESC·베일 모두 닫힘, `#pricing` 클릭 시 드로어 닫힘 + 헤더(67px) 아래 78px 안착 + 활성 표시 `#pricing`.
+- 스크린샷: `downloads/axc-collapsed-1440.png` · `axc-drawer-1440.png` · `axc-collapsed-1440-en.png` · `axc-drawer-1440-en.png` · `axc-collapsed-1152.png` · `axc-drawer-1152.png` · `axc-collapsed-390.png` · `axc-drawer-390.png` · `axc-drawer-390-en.png`
+
 ## 2026-12-17 — 좌측 테마 레일(264px) · 모바일 ☰ 서랍 (커밋 `a319bc4`)
 
 - **요청**: `aidodo.kr`·`b2b.aidodo.kr`·`bpo.aidodo.kr`와 통일된 좌측 테마별 사이드메뉴 — 상단 메뉴는 레일로 옮기고 헤더는 ☰ · 로고 · 🌐 KO · 통합 계정 · CTA만 남긴다.
