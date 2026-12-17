@@ -1070,6 +1070,135 @@
     html{scroll-behavior:auto;}
     *{transition:none !important;}
   }
+  /* ============================================================
+     2026-12-17 — 좌측 테마 레일(264px) · 모바일 ☰ 서랍
+     aidodo.kr · b2b.aidodo.kr · bpo.aidodo.kr와 같은 문법.
+     상단 메뉴 12개를 레일로 옮기고, 헤더에는 ☰ · 로고 · 🌐 KO · 통합 계정 · CTA만 남긴다.
+     레일 라벨은 KO/EN을 한 줄에 같이 적는다 — /en/은 별도 문서라 사전이 두 벌이 되지 않게.
+     ============================================================ */
+  .axc-rail{
+    position:fixed;top:0;left:0;bottom:0;width:264px;z-index:95;
+    background:#fff;border-right:1px solid var(--line);
+    display:flex;flex-direction:column;overflow:hidden;
+  }
+  .axc-rail .rail-top{
+    flex:0 0 auto;height:66px;display:flex;align-items:center;gap:10px;
+    padding:0 12px 0 16px;border-bottom:1px solid var(--line);background:#fff;z-index:2;
+  }
+  .axc-rail .rail-brand{display:flex;align-items:center;gap:9px;text-decoration:none;min-width:0;}
+  .axc-rail .rail-brand .brand-mark{width:26px;height:26px;flex:0 0 auto;}
+  .axc-rail .rail-brand span{display:flex;flex-direction:column;line-height:1.16;min-width:0;}
+  .axc-rail .rail-brand b{font-size:14.5px;font-weight:800;letter-spacing:.13em;color:var(--navy);}
+  .axc-rail .rail-brand i{font-style:normal;font-size:9.6px;font-weight:650;letter-spacing:.02em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .axc-rail .rail-x{
+    margin-left:auto;appearance:none;border:1px solid var(--line);background:#fff;color:var(--muted);
+    width:30px;height:30px;border-radius:9px;font-size:14px;line-height:1;cursor:pointer;flex:0 0 auto;
+    align-items:center;justify-content:center;display:none;
+  }
+  .axc-rail .rail-nav{
+    padding:12px 11px 4px;display:flex;flex-direction:column;gap:11px;flex:1 1 auto;
+    overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;scrollbar-color:#D7DEE8 transparent;
+  }
+  .axc-rail .rail-nav::-webkit-scrollbar{width:9px;}
+  .axc-rail .rail-nav::-webkit-scrollbar-thumb{background:#D7DEE8;border-radius:9px;border:3px solid #fff;}
+  .axc-rail .rail-nav::-webkit-scrollbar-track{background:transparent;}
+  .axc-rail .rail-grp{display:flex;flex-direction:column;gap:1px;}
+  .axc-rail .rail-h{
+    margin:0 0 4px;padding:0 8px;font-size:10.2px;font-weight:800;letter-spacing:.11em;
+    text-transform:uppercase;color:#8A97AB;line-height:1.5;
+    display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;
+  }
+  .axc-rail .rail-h i{font-style:normal;font-size:9.6px;font-weight:700;letter-spacing:.04em;color:#AAB5C4;text-transform:none;}
+  .axc-rail .rail-a{
+    display:flex;align-items:baseline;gap:8px;padding:5px 9px;border-radius:9px;
+    text-decoration:none;color:var(--slate);font-size:13.4px;font-weight:640;line-height:1.35;
+    transition:background .14s,color .14s;
+  }
+  .axc-rail .rail-a > span{flex:0 1 auto;min-width:0;}
+  .axc-rail .rail-a > i{font-style:normal;font-size:10.4px;font-weight:600;color:#A3AFBD;letter-spacing:.01em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .axc-rail .rail-a:hover{background:var(--soft);color:var(--navy);}
+  .axc-rail .rail-a:hover > i{color:var(--muted-2);}
+  .axc-rail .rail-a[aria-current="true"]{background:#EEF3FB;color:var(--navy);font-weight:800;}
+  .axc-rail .rail-a[aria-current="true"] > i{color:var(--accent);}
+  .axc-rail .rail-plat{display:flex;flex-direction:column;gap:3px;padding:4px 9px 5px;border-radius:9px;}
+  .axc-rail .rail-plat-k{display:flex;align-items:baseline;gap:7px;font-size:12.4px;font-weight:700;line-height:1.3;color:var(--navy);flex-wrap:wrap;}
+  .axc-rail .rail-plat-k i{font-style:normal;font-size:9.8px;font-weight:600;color:#A3AFBD;}
+  .axc-rail .rail-plat-l{display:flex;flex-wrap:wrap;gap:4px;}
+  .axc-rail .rail-plat-l a{
+    text-decoration:none;font-size:10.4px;font-weight:700;letter-spacing:.02em;line-height:1.3;color:var(--slate);
+    padding:1px 5px;border:1px solid var(--line);border-radius:6px;background:#fff;
+  }
+  .axc-rail .rail-plat-l a:hover{border-color:var(--navy);color:var(--navy);background:var(--soft-2);}
+  .axc-rail .rail-foot{flex:0 0 auto;padding:8px 11px 14px;background:#fff;border-top:1px solid var(--line-2);}
+  .axc-rail .rail-cta{
+    display:flex;align-items:center;gap:8px;justify-content:space-between;
+    padding:11px 13px;border-radius:11px;background:var(--navy);color:#fff;text-decoration:none;
+    font-size:13.2px;font-weight:750;line-height:1.35;
+  }
+  .axc-rail .rail-cta:hover{background:var(--navy-2);}
+  .axc-rail .rail-cta span{display:flex;flex-direction:column;min-width:0;}
+  .axc-rail .rail-cta i{font-style:normal;font-size:10px;font-weight:600;color:#AEBBD0;letter-spacing:.02em;}
+  .axc-rail .rail-cta b{font-weight:700;color:#D9BE93;flex:0 0 auto;}
+  .rail-veil{position:fixed;inset:0;background:rgba(11,18,32,.48);z-index:94;}
+  .rail-veil[hidden]{display:none;}
+  .rail-toggle{
+    display:none;appearance:none;width:38px;height:38px;flex:0 0 auto;border:1px solid var(--line);
+    border-radius:10px;background:#fff;color:var(--navy);cursor:pointer;align-items:center;justify-content:center;padding:0;
+  }
+  .rail-toggle:hover{border-color:#C9D2DE;background:var(--soft);}
+  .rail-toggle svg{width:19px;height:19px;}
+  /* 상단 메뉴는 레일이 대신한다 */
+  body.has-rail .nav-links{display:none;}
+  body.has-rail .menu-btn{display:none;}
+  body.has-rail .brand{margin-right:auto;}
+  body.has-rail .nav-inner{justify-content:flex-end;gap:10px;}
+  /* 앵커가 헤더에 가리지 않게 — main(#top)은 sticky 헤더만큼 띄운다 */
+  .docs-block[id]{scroll-margin-top:84px;}
+  main[id]{scroll-margin-top:66px;}
+  /* 데스크톱 — 레일 고정, 본문은 그만큼 오른쪽에서 시작 */
+  @media (min-width:1120px){
+    body.has-rail{padding-left:264px;}
+    body.has-rail .site-header .brand{display:none;}
+  }
+  /* 레일이 264px를 쓰므로 본문 폭이 1080px 이하가 되는 구간(1120~1299px)은
+     기존 1080px 이하 규칙과 같은 배치를 쓴다. */
+  @media (min-width:1120px) and (max-width:1299px){
+    .hero-grid{grid-template-columns:1fr;gap:40px;padding:64px 28px 72px;}
+    .hero-lead{max-width:46em;}
+    .hero-video{max-width:680px;}
+    .hero-facts{max-width:680px;}
+    .axis-grid{grid-template-columns:repeat(2,1fr);}
+    .ladder{grid-template-columns:repeat(2,1fr);}
+    .case-grid{grid-template-columns:repeat(2,1fr);}
+    .books{grid-template-columns:1fr 1fr;}
+    .architect{grid-template-columns:1fr;gap:32px;}
+    .portrait{max-width:420px;}
+    .patents{grid-template-columns:1fr;gap:20px;}
+    .check-grid{grid-template-columns:1fr;gap:26px;}
+    .docs-grid{grid-template-columns:1fr 1fr;}
+    .doc-mask{grid-column:1 / -1;}
+    .run-plat{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .ent-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .eco-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+  }
+  /* 모바일·태블릿 — 레일은 ☰ 서랍 */
+  @media (max-width:1119px){
+    body.has-rail .nav-inner{padding:0 14px;gap:9px;}
+    .rail-toggle{display:inline-flex;}
+    .axc-rail{left:-320px;width:min(300px,86vw);transition:left .22s ease;box-shadow:0 24px 60px -28px rgba(15,23,42,.5);visibility:hidden;}
+    body.rail-open .axc-rail{left:0;visibility:visible;}
+    body.rail-open{overflow:hidden;}
+    .axc-rail .rail-x{display:inline-flex;align-items:center;justify-content:center;}
+    /* 서랍이 열린 동안 헤더의 backdrop-filter 레이어를 끈다 */
+    body.rail-open .site-header{backdrop-filter:none;-webkit-backdrop-filter:none;background:#fff;}
+    /* 계정 위젯은 shadow root 안에서 visibility 를 되살리므로 display 로 가린다 */
+    body.rail-open #aidodoAccount{display:none;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .axc-rail{transition:none;}
+  }
+
 </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt (AI용 사이트 안내)">
 <meta name="keywords" content="AX 전환, AI 전환, 중소기업 AX 진단, AI 업무 전환 컨설팅, AI 에이전트 업무 설계, AI 워크플로 진단, 무인 AX 경영진단, AI workflow transformation, SMB AI transition, AI workflow triage">
@@ -1412,10 +1541,73 @@
 </style>
 <link rel="stylesheet" href="/assets/legal.css?v=20261212a">
 </head>
-<body>
+<body class="has-rail">
+
+<!-- 좌측 테마 레일 — 진단 안내 · 상품·가격 · 신청·문의 · 다른 플랫폼. 모바일에서는 ☰ 서랍 -->
+<aside class="axc-rail" id="axcRail" aria-label="AXC 메뉴 · AXC menu">
+  <div class="rail-top">
+    <a class="rail-brand" href="#top" aria-label="AIDODO AXC — 홈 · home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="13" fill="#0F172A"/><path d="M18 45 32 18l14 27" stroke="#fff" stroke-width="4.2" fill="none"/><rect x="42" y="43" width="8" height="8" fill="#B08344"/></svg>
+      <span><b>AIDODO</b><i>AXC · 실전 AX 컨설팅</i></span>
+    </a>
+    <button class="rail-x" type="button" data-rail-close aria-label="메뉴 닫기 · Close menu">✕</button>
+  </div>
+  <nav class="rail-nav" aria-label="AXC 섹션 메뉴 · Section menu">
+    <div class="rail-grp">
+      <p class="rail-h">진단 안내<i>Diagnosis</i></p>
+      <a class="rail-a" href="#top" data-rail-spy><span>소개 · 첫 화면</span><i>Overview</i></a>
+      <a class="rail-a" href="#mission" data-rail-spy><span>사명 · 두 고객</span><i>Mission</i></a>
+      <a class="rail-a" href="#problem" data-rail-spy><span>네 가지 병목</span><i>Bottlenecks</i></a>
+      <a class="rail-a" href="#difference" data-rail-spy><span>차별점</span><i>Difference</i></a>
+      <a class="rail-a" href="#data" data-rail-spy><span>보유 데이터</span><i>Data</i></a>
+      <a class="rail-a" href="#sample" data-rail-spy><span>견본 진단서</span><i>Sample brief</i></a>
+      <a class="rail-a" href="#cases" data-rail-spy><span>AX 사례 6분야</span><i>AX cases</i></a>
+      <a class="rail-a" href="#run" data-rail-spy><span>실행 연결</span><i>Execution</i></a>
+    </div>
+    <div class="rail-grp">
+      <p class="rail-h">상품·가격<i>Product</i></p>
+      <a class="rail-a" href="#pricing" data-rail-spy><span>네 단계 · 가격</span><i>Pricing</i></a>
+      <a class="rail-a" href="#documents" data-rail-spy><span>필요 서류</span><i>Documents</i></a>
+      <a class="rail-a" href="#terms" data-rail-spy><span>범위 · 조건</span><i>Terms</i></a>
+    </div>
+    <div class="rail-grp">
+      <p class="rail-h">신청·문의<i>Apply</i></p>
+      <a class="rail-a" href="#check" data-rail-spy><span>자가진단 10문항</span><i>Self-check</i></a>
+      <a class="rail-a" href="#books" data-rail-spy><span>작가 · 저서</span><i>Author</i></a>
+      <a class="rail-a" href="#faq" data-rail-spy><span>자주 묻는 질문</span><i>FAQ</i></a>
+      <a class="rail-a" href="https://panc.krsys.net/c/cmxof678i00azds6zze3tceve" target="_blank" rel="noopener"><span>24시간 AI 명함</span><i>AI card</i></a>
+    </div>
+    <div class="rail-grp">
+      <p class="rail-h">다른 플랫폼<i>Platforms</i></p>
+      <div class="rail-plat"><span class="rail-plat-k">허브 · 고객센터<i>Hub &amp; CS</i></span><span class="rail-plat-l"><a href="https://aidodo.kr/">AIDODO</a><a href="https://cs.aidodo.kr/">CS</a></span></div>
+      <div class="rail-plat"><span class="rail-plat-k">실행 · 운영<i>Run &amp; ops</i></span><span class="rail-plat-l"><a href="https://cloud.aidodo.kr/">AX Cloud</a><a href="https://bpo.aidodo.kr/">BPO</a></span></div>
+      <div class="rail-plat"><span class="rail-plat-k">거래 · 정산<i>Trade &amp; pay</i></span><span class="rail-plat-l"><a href="https://b2b.aidodo.kr/">B2B</a><a href="https://pay.aidodo.kr/">Pay</a></span></div>
+      <div class="rail-plat"><span class="rail-plat-k">접점 · 기록<i>Touch &amp; records</i></span><span class="rail-plat-l"><a href="https://pro.aidodo.kr/">PRO</a><a href="https://kamf.aidodo.kr/">KAMF</a><a href="https://showcase.aidodo.kr/">Showcase</a><a href="https://geo.aidodo.kr/">GEO</a></span></div>
+    </div>
+  </nav>
+  <div class="rail-foot">
+    <a class="rail-cta" href="/intake/"><span><span>진단 설문 시작</span><i>axc.aidodo.kr · 12분 · KO/EN</i></span><b aria-hidden="true">→</b></a>
+  </div>
+</aside>
+<div class="rail-veil" id="railVeil" data-rail-close hidden></div>
+<noscript><style>
+  .axc-rail,.rail-veil,.rail-toggle{display:none !important;}
+  body.has-rail{padding-left:0 !important;}
+  body.has-rail .nav-links{display:flex;}
+  body.has-rail .site-header .brand{display:flex;}
+  @media (max-width:1000px){
+    body.has-rail .nav-links{display:none;}
+    body.has-rail .nav-links.open{display:flex;}
+    body.has-rail .menu-btn{display:block;}
+  }
+</style></noscript>
+
 
 <header class="site-header">
   <div class="nav-inner">
+    <button class="rail-toggle" type="button" data-rail-open aria-controls="axcRail" aria-expanded="false" aria-label="메뉴 열기 · Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
     <a class="brand" href="#top" aria-label="AIDODO 홈">
       <span class="brand-dot" aria-hidden="true"></span>
       <span class="brand-name">AIDODO</span>
@@ -2654,6 +2846,82 @@
 })();
 </script>
 
+<script>
+/* 좌측 테마 레일 — 모바일 ☰ 서랍 · 스크롤 위치에 따른 활성 메뉴. 2026-12-17 */
+(function(){
+  "use strict";
+  var body = document.body;
+  var rail = document.getElementById("axcRail");
+  if (!rail) return;
+  if (body.className.indexOf("has-rail") < 0) body.className = (body.className + " has-rail").trim();
+
+  var toggles = [].slice.call(document.querySelectorAll("[data-rail-open]"));
+  var closers = [].slice.call(document.querySelectorAll("[data-rail-close]"));
+  var veil = document.getElementById("railVeil");
+
+  function isOpen(){ return body.classList.contains("rail-open"); }
+  function sync(){
+    toggles.forEach(function(b){ b.setAttribute("aria-expanded", isOpen() ? "true" : "false"); });
+    if (veil) veil.hidden = !isOpen();
+  }
+  function openRail(){
+    body.classList.add("rail-open");
+    sync();
+    var first = rail.querySelector('.rail-a[aria-current="true"]') || rail.querySelector(".rail-a");
+    if (first && window.innerWidth < 1120) { try { first.focus({ preventScroll: true }); } catch (e) {} }
+  }
+  function closeRail(){ body.classList.remove("rail-open"); sync(); }
+
+  toggles.forEach(function(b){ b.addEventListener("click", function(){ isOpen() ? closeRail() : openRail(); }); });
+  closers.forEach(function(b){ b.addEventListener("click", closeRail); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && isOpen()) closeRail(); });
+  /* 서랍에서 메뉴를 누르면 닫는다 — 같은 페이지 안 앵커도 포함 */
+  rail.addEventListener("click", function(e){
+    var a = e.target && e.target.closest ? e.target.closest("a") : null;
+    if (a && window.innerWidth < 1120) closeRail();
+  });
+  var mq = window.matchMedia("(min-width:1120px)");
+  var onChange = function(){ if (mq.matches) closeRail(); };
+  if (mq.addEventListener) mq.addEventListener("change", onChange);
+  else if (mq.addListener) mq.addListener(onChange);
+  sync();
+
+  /* ---------- 스크롤 활성 메뉴 ---------- */
+  var items = [].slice.call(rail.querySelectorAll("a[data-rail-spy]")).map(function(a){
+    var id = (a.getAttribute("href") || "").replace(/^#/, "");
+    var el = id ? document.getElementById(id) : null;
+    return el ? { a: a, el: el } : null;
+  }).filter(Boolean).sort(function(x, y){
+    return x.el.getBoundingClientRect().top - y.el.getBoundingClientRect().top;
+  });
+  if (!items.length) return;
+
+  var ticking = false;
+  var lastActive = null;
+  function paint(){
+    ticking = false;
+    var y = window.scrollY + 120, cur = null;
+    items.forEach(function(it){
+      if (it.el.getBoundingClientRect().top + window.scrollY <= y) cur = it;
+    });
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = items[items.length - 1];
+    items.forEach(function(it){
+      if (it === cur) it.a.setAttribute("aria-current", "true");
+      else it.a.removeAttribute("aria-current");
+    });
+    /* 활성 메뉴가 바뀌면 레일 안에서만 보이도록 맞춘다(서랍이 닫혀 있으면 건너뜀) */
+    if (cur && cur !== lastActive && window.getComputedStyle(rail).visibility !== "hidden") {
+      try { cur.a.scrollIntoView({ block: "nearest" }); } catch (e) {}
+    }
+    lastActive = cur;
+  }
+  function onScroll(){ if (!ticking) { ticking = true; requestAnimationFrame(paint); } }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  paint();
+  window.addEventListener("load", paint);
+})();
+</script>
 <script src="https://cloud.aidodo.kr/assets/account-widget.js?v=20261212bw2" defer></script>
 <script>
 /* 상단 계정 위젯 — 430px 이하에서도 '로그인' 글자 라벨을 함께 보여 준다.
