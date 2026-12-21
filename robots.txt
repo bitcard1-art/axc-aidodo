@@ -1,6 +1,8 @@
 # robots.txt — axc.aidodo.kr (AXC · AIDODO AX 컨설팅)
 # AI 검색·추천(GEO/AEO)을 위해 주요 AI 크롤러와 검색 봇에 전체 공개합니다.
 # 사업자용 내부 페이지(/admin/)만 제외합니다.
+# AI용 요약: https://axc.aidodo.kr/llms.txt · AI 카탈로그: https://axc.aidodo.kr/ai-catalog.json · MCP 발견 파일: https://axc.aidodo.kr/.well-known/mcp.json · MCP: https://api.aidodo.kr/mcp
+# PANC(판크) 발견 파일: https://panc.krsys.net/llms.txt · https://panc.krsys.net/ai-catalog.json
 
 # ── OpenAI (ChatGPT, Search) ──
 User-agent: GPTBot
