@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "kr.aidodo/aidodo-mcp",
   "title": "AIDODO AXC — 리노 AX 경영진단·실전 컨설팅 (공용 서버 도도 · Dodo)",
-  "description": "AXC (axc.aidodo.kr) is AIDODO's hands-on AX consulting site by author Lino (Youngdo Lee) — a four-page AX diagnosis brief for US$149, then deeper diagnostics, a launch package and a 60-minute executive session. It uses the single AIDODO MCP server at https://api.aidodo.kr/mcp: aidodo_list_services, aidodo_get_requirements, aidodo_submit_request, aidodo_check_status and company_cs_inquire. Submissions are inquiries only; price, scope and contract are confirmed by a human reply. 44 tools total.",
-  "description_ko": "axc.aidodo.kr은 작가 리노(Lino)의 실전 AX 컨설팅 사이트입니다. 공용 MCP 서버 https://api.aidodo.kr/mcp(도도)의 aidodo_list_services·aidodo_get_requirements·aidodo_submit_request·aidodo_check_status·company_cs_inquire를 제공합니다. 접수는 문의이며 가격·범위·계약은 사람의 회신으로 확정됩니다. 전체 44개 도구.",
-  "version": "1.9.1",
+  "description": "AXC (axc.aidodo.kr) is AIDODO's hands-on AX consulting site by author Lino (Youngdo Lee) — a four-page AX diagnosis brief for US$149, then deeper diagnostics, a launch package and a 60-minute executive session. It uses the single AIDODO MCP server at https://api.aidodo.kr/mcp: aidodo_list_services, aidodo_get_requirements, aidodo_submit_request, aidodo_check_status and company_cs_inquire. Submissions are inquiries only; price, scope and contract are confirmed by a human reply. 46 tools total.",
+  "description_ko": "axc.aidodo.kr은 작가 리노(Lino)의 실전 AX 컨설팅 사이트입니다. 공용 MCP 서버 https://api.aidodo.kr/mcp(도도)의 aidodo_list_services·aidodo_get_requirements·aidodo_submit_request·aidodo_check_status·company_cs_inquire를 제공합니다. 접수는 문의이며 가격·범위·계약은 사람의 회신으로 확정됩니다. 전체 46개 도구.",
+  "version": "1.9.3",
   "protocolVersion": "2026-07-28",
   "supportedProtocolVersions": [
     "2026-07-28",
@@ -66,8 +66,8 @@
     "role_en": "AX diagnosis and hands-on consulting — author Lino's $149 AX diagnosis brief connected to execution (Cloud, BPO, B2B)."
   },
   "tools": {
-    "count": 44,
-    "countVerifiedAt": "2026-12-21",
+    "count": 46,
+    "countVerifiedAt": "2026-12-22",
     "site_relevant": [
       "aidodo_list_services",
       "aidodo_get_requirements",
@@ -121,10 +121,12 @@
       "axc_get_packages",
       "cloud_get_plans",
       "bpo_list_services",
-      "cs_list_agents"
+      "cs_list_agents",
+      "dodo_worklog_write",
+      "dodo_worklog_read"
     ],
-    "readOnly": 29,
-    "write": 15,
+    "readOnly": 30,
+    "write": 16,
     "categories": {
       "platform_catalog": 2,
       "intake_status": 2,
@@ -142,7 +144,8 @@
       "pay": 3,
       "axc": 1,
       "cloud": 1,
-      "cs": 1
+      "cs": 1,
+      "dodo_office": 2
     }
   },
   "authentication": {
@@ -201,7 +204,9 @@
       "kamf_store_upsert",
       "sales_pipeline_summary",
       "sales_draft_opportunity",
-      "company_sales_talk"
+      "company_sales_talk",
+      "dodo_worklog_write",
+      "dodo_worklog_read"
     ],
     "admin_token_tools": [
       "admin_overview"
@@ -252,13 +257,13 @@
   "registry": {
     "id": "kr.aidodo/aidodo-mcp",
     "url": "https://registry.modelcontextprotocol.io/?q=kr.aidodo",
-    "note": "Official MCP Registry latest is 1.9.1 (published 2026-12-21); the live server is 1.9.1 with 44 tools (29 public read-only incl. 5 PANC + 3 Job + 3 Pay + AXC/Cloud/BPO/CS 4, 2 guest, 2 case-key, 10 delegation-token, 1 admin).",
+    "note": "Official MCP Registry latest is 1.9.1 (published 2026-12-21); the live server is 1.9.3 with 46 tools (29 public read-only incl. 5 PANC + 3 Job + 3 Pay + AXC/Cloud/BPO/CS 4, 2 guest, 2 case-key, 12 delegation-token incl. dodo_worklog_write and dodo_worklog_read, 1 admin).",
     "status": "active",
     "latestPublishedVersion": "1.9.1",
     "latestPublishedAt": "2026-12-21",
-    "description": "AIDODO by KRSYS: 11 core platforms, 13 domains, 44 tools - GEO, trade, KAMF, PANC, Job, Pay."
+    "description": "AIDODO by KRSYS: 11 core platforms, 13 domains, 46 tools - GEO, trade, KAMF, PANC, Job, Pay."
   },
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "hubCatalog": "https://aidodo.kr/ai-catalog.json",
   "ard": "https://axc.aidodo.kr/.well-known/ard.json",
   "panc": {
