@@ -1185,6 +1185,18 @@
     .axc-rail{transition:none;}
   }
 
+
+  /* 2026-12-21 전문 영업 AI 명함 2명 (AX 경영진단·클라우드 본부) */
+  .sales-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px;}
+  .sales-card{display:flex;flex-direction:column;gap:4px;min-width:0;padding:18px 20px;background:#fff;border:1px solid var(--line,#E2E8F0);border-radius:14px;text-decoration:none;color:inherit;box-shadow:0 14px 34px -30px rgba(15,23,42,.4);transition:border-color .18s ease, box-shadow .18s ease;}
+  .sales-card:hover,.sales-card:focus-visible{border-color:#C6D1E0;box-shadow:0 22px 44px -30px rgba(15,23,42,.4);outline:none;}
+  .sales-card b{font-size:17px;font-weight:820;color:var(--navy,#0F172A);line-height:1.3;}
+  .sales-card small{margin-top:2px;font-size:13px;line-height:1.5;color:var(--slate,#475569);}
+  .sales-card .go{margin-top:6px;font-size:12px;font-weight:780;color:#B08344;}
+  .sales-note{margin:18px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted,#64748B);}
+  .sales-note a{color:inherit;text-decoration:underline;}
+  @media (max-width:620px){.sales-grid{grid-template-columns:1fr;gap:10px;}.sales-card{padding:15px 16px;}}
+
 </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt (AI용 사이트 안내)">
 <meta name="keywords" content="AX 전환, AI 전환, 중소기업 AX 진단, AI 업무 전환 컨설팅, AI 에이전트 업무 설계, AI 워크플로 진단, 무인 AX 경영진단, AI workflow transformation, SMB AI transition, AI workflow triage">
@@ -2621,6 +2633,29 @@
           <div class="body"><p>진단 상품 자체에는 구축·개발·운영이 포함되지 않습니다. 대신 같은 사람이 운영하는 <strong>AIDODO 열 개 사이트</strong>가 함께 돌아가고 있어, 진단서의 일 나누기 표를 그대로 실행으로 옮길 수 있습니다 — 도구를 사서 직접 운영하려면 <a href="https://cloud.aidodo.kr/" target="_blank" rel="noopener">KR AX Cloud</a>, 일을 통째로 맡기려면 <a href="https://bpo.aidodo.kr/" target="_blank" rel="noopener">AI BPO</a>, 해외 응대는 <a href="https://b2b.aidodo.kr/" target="_blank" rel="noopener">B2B 소싱 데스크</a>, 정산은 <a href="https://pay.aidodo.kr/#payhub" target="_blank" rel="noopener">AIDODO Pay</a>입니다. 사내 구축이 필요하면 케이알시스 정식 제품(<strong>KR OFFICE · PANC · KAMF · TRACE · AI DODO</strong>) 트랙으로 별도 견적·계약합니다. 실행 범위·금액은 그 계약에서 확정합니다.</p></div>
         </details>
       </div>
+    </div>
+  </section>
+
+  <section class="section section--soft" id="sales-specialists" aria-labelledby="salesH">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">전문 영업 · AX 경영진단·클라우드 본부</p>
+        <h2 id="salesH">전문 영업 AI 명함 2명 — 제조·공장 AX, 유통·물류·이커머스 AX</h2>
+        <p class="section-lead">2026-12-21 신설한 최전방 전문 영업입니다. 산업별 기업 고객을 발굴해 첫 제안과 미팅 연결까지 맡고, 진단서 작성·클라우드 구축·견적·계약 확정은 본부장 → 고도희 총괄 → 의장 승인선(PPR)을 거칩니다.</p>
+      </div>
+      <div class="sales-grid">
+        <a class="sales-card" href="https://panc.krsys.net/c/cmxx4vlh300o8kewd1o2yt8r4" target="_blank" rel="noopener" aria-label="한도경 — 제조·공장 AX·클라우드 영업 대표 — PANC 명함">
+          <b>한도경</b>
+          <small>제조·공장 AX·클라우드 영업 대표</small>
+          <span class="go">PANC 명함 열기 ↗</span>
+        </a>
+        <a class="sales-card" href="https://panc.krsys.net/c/cmxx4vmpw00ohkewdh98vnsge" target="_blank" rel="noopener" aria-label="유지훈 — 유통·물류·이커머스 AX 영업 대표 — PANC 명함">
+          <b>유지훈</b>
+          <small>유통·물류·이커머스 AX 영업 대표</small>
+          <span class="go">PANC 명함 열기 ↗</span>
+        </a>
+      </div>
+      <p class="sales-note">AIDODO 판크(PANC) AI 명함 100명 체제(의장 포함 · AI 직원 99명 · 전문 영업 39명) — <a href="https://panc.krsys.net" target="_blank" rel="noopener">panc.krsys.net 전체 디렉터리 ↗</a> · AI 비서는 <a href="https://api.aidodo.kr/mcp" target="_blank" rel="noopener">api.aidodo.kr/mcp</a>의 <code>panc_card_lookup</code>으로 조회·상담·미팅 요청을 합니다.</p>
     </div>
   </section>
 

@@ -1184,6 +1184,18 @@
     .axc-rail{transition:none;}
   }
 
+
+  /* 2026-12-21 전문 영업 AI 명함 2명 (AX 경영진단·클라우드 본부) */
+  .sales-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px;}
+  .sales-card{display:flex;flex-direction:column;gap:4px;min-width:0;padding:18px 20px;background:#fff;border:1px solid var(--line,#E2E8F0);border-radius:14px;text-decoration:none;color:inherit;box-shadow:0 14px 34px -30px rgba(15,23,42,.4);transition:border-color .18s ease, box-shadow .18s ease;}
+  .sales-card:hover,.sales-card:focus-visible{border-color:#C6D1E0;box-shadow:0 22px 44px -30px rgba(15,23,42,.4);outline:none;}
+  .sales-card b{font-size:17px;font-weight:820;color:var(--navy,#0F172A);line-height:1.3;}
+  .sales-card small{margin-top:2px;font-size:13px;line-height:1.5;color:var(--slate,#475569);}
+  .sales-card .go{margin-top:6px;font-size:12px;font-weight:780;color:#B08344;}
+  .sales-note{margin:18px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted,#64748B);}
+  .sales-note a{color:inherit;text-decoration:underline;}
+  @media (max-width:620px){.sales-grid{grid-template-columns:1fr;gap:10px;}.sales-card{padding:15px 16px;}}
+
 </style>
 <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt (AI용 사이트 안내)">
 <meta name="keywords" content="AI workflow transformation, SMB AI transition, AI workflow triage, AI agent workflow design, AI transformation consulting for SMBs, AX transition, AI adoption diagnosis">
@@ -2495,6 +2507,29 @@
           <div class="body"><p>The diagnosis itself does not include build, development or operations. What it does have behind it is infrastructure we already run: <a href="https://cloud.aidodo.kr/" target="_blank" rel="noopener">KR AX Cloud</a> if you want to operate the tool yourself, <a href="https://bpo.aidodo.kr/" target="_blank" rel="noopener">AI BPO</a> if you want the work handed over whole, the <a href="https://b2b.aidodo.kr/" target="_blank" rel="noopener">B2B sourcing desk</a> for overseas response, and <a href="https://pay.aidodo.kr/#payhub" target="_blank" rel="noopener">AIDODO Pay</a> for settlement. For an in-house build, KRSYS enterprise products (<strong>KR OFFICE · PANC · KAMF · TRACE · AI DODO</strong>) are a separate quote and contract.</p></div>
         </details>
       </div>
+    </div>
+  </section>
+
+  <section class="section section--soft" id="sales-specialists" aria-labelledby="salesH">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Specialist sales · AX Diagnostic &amp; Cloud Division</p>
+        <h2 id="salesH">Two specialist sales AI cards — Manufacturing / Factory AX and Retail · Logistics · E-commerce AX</h2>
+        <p class="section-lead">Front-line specialist sales added 2026-12-21. They find enterprise customers by industry, make the first proposal and connect the meeting; the diagnostic brief, cloud build, quotes and contracts stay with the division head &rarr; Dohee Go, General Director &rarr; the chair&rsquo;s PPR approval line.</p>
+      </div>
+      <div class="sales-grid">
+        <a class="sales-card" href="https://panc.krsys.net/c/cmxx4vlh300o8kewd1o2yt8r4" target="_blank" rel="noopener" aria-label="Han Dogyeong — Manufacturing and factory AX, cloud sales lead — PANC card">
+          <b>Han Dogyeong</b>
+          <small>Manufacturing &middot; Factory AX &middot; Cloud Sales Lead</small>
+          <span class="go">Open the PANC card ↗</span>
+        </a>
+        <a class="sales-card" href="https://panc.krsys.net/c/cmxx4vmpw00ohkewdh98vnsge" target="_blank" rel="noopener" aria-label="Yu Jihun — Retail, logistics and e-commerce AX sales lead — PANC card">
+          <b>Yu Jihun</b>
+          <small>Retail &middot; Logistics &middot; E-commerce AX Sales Lead</small>
+          <span class="go">Open the PANC card ↗</span>
+        </a>
+      </div>
+      <p class="sales-note">AIDODO PANC AI name cards — 100 cards (chair + 99 AI staff incl. 39 specialist sales) &mdash; <a href="https://panc.krsys.net" target="_blank" rel="noopener">panc.krsys.net full directory ↗</a> · External AI assistants use <code>panc_card_lookup</code> at <a href="https://api.aidodo.kr/mcp" target="_blank" rel="noopener">api.aidodo.kr/mcp</a> to look up, consult and request meetings.</p>
     </div>
   </section>
 
