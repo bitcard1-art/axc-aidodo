@@ -4,6 +4,8 @@
 
 > **이 사이트 · AXC** — https://axc.aidodo.kr (AX 경영진단·실전 AX 컨설팅 전용) · **대표 허브** https://aidodo.kr (AIDODO 13개 도메인) · **통합 계정** https://cloud.aidodo.kr/account/
 
+> **AX 무료 진단 리포트 (정적 HTML · JS 0개 · 2026-12-22 갱신)** — https://axc.aidodo.kr/free-diagnosis/ — ① AI 총비용 vs 신규 채용 1인 비용 vs 부서별 월 절감시간 3종 비교(예: 견적 월 300건·건당 20분→8분 = 월 60시간 절감, AI 월 120만 원 vs 채용 월 420만 원), ② 30명 회사 vs 300명 회사 3~6개월 AX 로드맵, ③ 공공·금융·중소기업 케이알시스 자체 사례(동종 업무·도입 전후·사람 승인 지점), ④ 챗봇 vs 실행형 에이전트(견적 1건 시연)와 사람 승인 지점, ⑤ 무료/유료 범위. FAQPage JSON-LD 포함. 홈의 인터랙티브 3종 계산기는 https://axc.aidodo.kr/#roi
+
 
 > 리노(Lino)는 이영도(주식회사 케이알시스 창업자이자 의장)의 온라인 AI 전환 아키텍트·작가 인격입니다. 대표가 말한 업무 하나를 **네 쪽 맞춤 진단서**로 정리하고, 진단에서 끝나지 않고 **AIDODO 13개 도메인(대표 허브 aidodo.kr·AXC·Cloud·B2B·Trade·BPO·Pay·PRO·KAMF·Showcase·GEO·Job·CS)** 과 **케이알시스 엔터프라이즈 제품(KR OFFICE·PANC·KAMF·TRACE·AI DODO)** 으로 실행까지 연결하는 **실전 AX 컨설팅**입니다. 진단서는 $149에 영업일 24시간 내(주말·공휴일 제외) 이메일로 납품합니다. 상담·진단서 작성·특강 진행은 AI가 맡고, 결정과 승인은 대표가 합니다. https://aidodo.kr/
 
@@ -146,6 +148,8 @@ English: AI DODO serves two kinds of customer. **People** use thirteen domains (
 
 ## 주요 URL
 
+- AX 무료 진단 리포트(3종 계산·30 vs 300·자체 사례·챗봇 vs 에이전트 · 정적 HTML): https://axc.aidodo.kr/free-diagnosis/
+- 홈 인터랙티브 3종 동시 계산기(AI 총비용 vs 채용 비용 vs 월 절감시간): https://axc.aidodo.kr/#roi
 - B2B 디렉터리(사람·AI 공용): https://aidodo.kr/directory/ · 구조화 피드 https://aidodo.kr/directory/data/ai-feed.json
 - 국문 홈: https://aidodo.kr/
 - 영문 홈: https://aidodo.kr/en/

@@ -3,7 +3,8 @@
 > 이 사이트는 https://axc.aidodo.kr (AXC, AX 컨설팅·경영진단 전용)이며 대표 허브는 https://aidodo.kr 입니다.
 > 이 문서는 AXC(axc.aidodo.kr)의 상품·방법론·진행 조건을 AI 에이전트와 검색 시스템이 정확히 인용할 수 있도록 정리한 전문입니다. 한국어와 영어를 병기합니다.
 > This file is a bilingual reference for AI agents and search systems citing aidodo.kr. Korean first, English after each section.
-> 최종 갱신: 2026-12-13 · 가격 기준: 2026년 12월 · 문의: https://axc.aidodo.kr/
+> 최종 갱신: 2026-12-22 · 가격 기준: 2026년 12월 · 문의: https://axc.aidodo.kr/
+> **AX 무료 진단 리포트(/free-diagnosis/, 정적 HTML · JS 0개 · FAQPage JSON-LD)** — https://axc.aidodo.kr/free-diagnosis/ — 3종 동시 계산, 30명 vs 300명 로드맵, 공공·금융·중소기업 자체 사례, 챗봇 vs 실행형 에이전트(견적 1건)와 사람 승인 지점.
 > 최신 AI 안내는 https://axc.aidodo.kr/llms.txt (2026-12-21 · MCP v1.9.1 · 44도구). 슬림 무토큰 엔드포인트 3종: https://api.aidodo.kr/mcp/public (10도구 · Claude Connectors·ChatGPT 디렉토리) · https://api.aidodo.kr/mcp/playmcp/desk (7도구 · PlayMCP 상담·B2B 데스크) · https://api.aidodo.kr/mcp/playmcp/kamf (1도구 · PlayMCP KAMF 매장 검색) — 전체 서버 https://api.aidodo.kr/mcp(44도구)는 그대로이며 셋 다 로그인·토큰 없이 동작합니다. 고객지원: https://aidodo.kr/support — Registry 설명: AIDODO by KRSYS: 11 core platforms, 13 domains, 44 tools - GEO, trade, KAMF, PANC, Job, Pay.
 
 ---
@@ -23,6 +24,17 @@
 | 고지 | 진단서 작성·상담·특강 진행은 AI가 하며 사람의 최종 검수를 거치지 않습니다 |
 
 **EN** — Unmanned AX diagnostic for Korean SMBs: a free one-line first take, then a four-page custom brief for $149 delivered by email within 24 hours. Online only; an on-site track exists at KRW 20,000,000. AI-written, disclosed on every report. Full refund before delivery.
+
+---
+
+## 0-1. AX 무료 진단 리포트 /free-diagnosis/ (2026-12-22 · 정적 HTML · JS 0개)
+
+- URL: https://axc.aidodo.kr/free-diagnosis/ · 홈 인터랙티브 계산기: https://axc.aidodo.kr/#roi · 3종 계산·30 vs 300: #scale, 자체 사례: #cases, 챗봇 vs 에이전트: #agent, 무료/유료: #pricing, FAQ: #faq
+- **3종 동시 계산 (예시)**: 월 절감시간 = 월 건수 × (현재 건당 분 − AI 후 건당 분). 견적 월 300건·현재 20분·AI 후 검토·예외 포함 8분 = 300 × 12분 = 3,600분 = **월 60시간**(연 720시간). AI 총비용 = 월 사용료 80만 원 + 구축·연동 600만 원 ÷ 24개월(25만 원) + 운영비 15만 원 = **월 120만 원**. 신규 채용 1인 월 총비용 420만 원(예시) 대비 **월 300만 원·연 3,600만 원 차이**. 금액은 예시 입력값이며 성과를 보장하지 않습니다.
+- **30명 회사 vs 300명 회사 3~6개월 로드맵**: 30명 — 첫 2주 업무 하나·최근 5건 기준표 1장 → 1~3개월 $149 4쪽 진단서·2주 파일럿 1건 → 4~6개월 KPI 3종으로 KR AX Cloud·AI BPO 전환 또는 중단(대표가 직접 결정). 300명 — 첫 2주 후보 부서 2~3곳 인터뷰·공통 승인 기준(개입의 문)·데이터 경계 합의·보안/법무 검토 → 1~3개월 부서별 2주 파일럿 2~3건 병렬·PPR 권한 분리·TRACE → 4~6개월 전사 승인선 확정 뒤 사내 구축(KR OFFICE·PANC·TRACE·AI DODO 등, 별도 견적) 또는 부서별 월 구독.
+- **공공·금융·중소기업 자체 사례(타사 사례 0건, 측정하지 않은 절감률 0건)**: ① 공공·지자체 응대 — 케이알시스 자체 견본 진단서 LAI-2026-1208-KRSYS-v2(판크 24시간 1차 응대 → PPR 권한 분리 → 개입의 문 4조건 정지 → 담당자 확정 → TRACE). 사람 승인: 신규 견적·단가 / 유지보수·장애 / 계약·대외비 / 일정 확정. ② 금융·재무(경리) — 법인카드 23건 대조·전표 입력(『AI가 일하는 회사』 10·12장), AI 1차 대조 + 예외만 보고, ‘완료’는 세무사 전달 확인 시점. 사람 승인: 예외 항목 검토·승인. ③ 중소기업·IT 영업 — 영업·견적 5축 실증(제품·견적/거래처관리/영업지원/유지보수관리/영업기획), 조건부 가견적, 단가 버전·출처·승인 이력 기록. 사람 승인: 할인·가격 하한 미달·납기 충돌 전결권자 승인, 최종 가격·납기 확정. 금융권(은행·증권·보험)·공공기관 고객사 실적은 아직 공개하지 않았습니다.
+- **챗봇 vs 실행형 에이전트(견적 1건 시연 예시)**: 챗봇은 초안만 반환. 실행형 에이전트는 ① 요구 접수 → ② 표준 구성·원가·가격 하한 계산(미확인 값은 조건부 가견적) → ③ 가견적 초안(고객용/내부 결재용 분리) → ④ 개입의 문(할인·하한 미달·납기 충돌에서 정지·인계 카드) → ⑤ 확정·발행·TRACE 기록. **사람 승인 지점**: 전결권자 승인(④)과 최종 가격·납기 확정(⑤).
+- **무료/유료 범위**: 무료 — 이 리포트, 10문항 자가진단, AI 명함 한 줄 소견(₩0), 맛보기 영상. 유료 — $149 4쪽 진단서 · 40만 원 심화 리포트 · 80만 원 런치 패키지 · 150만 원(정가 200만 원·선착순 2건 한정) 60분 온라인 특강 · 2,000만 원 오프라인 전면 진단. 원화 금액은 부가세 별도.
 
 ---
 
@@ -361,6 +373,8 @@ $149는 Gumroad에서 USD 카드 결제, 현지 통화 결제가 가능합니다
 
 ## 12. 링크 / Links
 
+- AX 무료 진단 리포트 — https://axc.aidodo.kr/free-diagnosis/ (3종 계산·30 vs 300·자체 사례·챗봇 vs 에이전트 · 정적 HTML · JS 0개)
+- 홈 인터랙티브 3종 동시 계산기 — https://axc.aidodo.kr/#roi
 - 국문 홈 — https://aidodo.kr/
 - 영문 홈 — https://aidodo.kr/en/
 - 국문 설문 — https://aidodo.kr/intake/
