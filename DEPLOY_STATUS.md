@@ -6,6 +6,18 @@
 
 # 배포·검증 기록 — axc.aidodo.kr (bitcard1-art/axc-aidodo)
 
+## 2026-12-24 — ✨ UI 단순화 + 하단 캄프식 정리 (GEO·MCP 무손상, 커밋 `e8c478f` · `48b4d7b`)
+
+- **지시**: 12-23 완료한 7개 사이트(`kamf`·`showcase`·`pro`·`trade`·`b2b`·`bpo`·`geo`)와 같은 원칙으로 `axc.aidodo.kr` UI 단순화. 사람 눈엔 핵심만 · GEO/MCP 문구는 하단 기본 접힘 · 문구·데이터 삭제 0 · 판크 명함 중복 0 · 가격($149·40·80·150만·2,000만 원) 유지.
+- **첫 화면 흐름(사람 눈엔 핵심만)**: 히어로(짧은 리드) → 밴드 → `#roi` 3종 동시 계산기 → `#sample` 견본 진단서 4쪽 → `#cases` AX 사례 6분야 → `#pricing` 네 단계 가격 → `#check` 10문항 자가진단 → `#books` 작가·저서 → 최종 CTA → `#faq`(7문항 기본 접힘).
+- **하단 기본 접힘 `#aiDevInfo`(AI·개발자용 안내 보기)** 로 이동(텍스트 삭제 0 — 원문 토큰 missing 0, href missing 0): 장문 리드 원문 4개(히어로·견본·사례·가격), 계산기 정적 표, `#mission`·`#problem`·`#difference`·`#scale`·`#data`·`#agent-vs-chat`·`#case-brief`·`#run`·`#terms`·`#sales-specialists`, 견본 영문 보조 사례·사내 영업·견적 5축 요약(`#sales-ai`, 영상 preload=none), 가격 오프라인·안내문·필요 서류(`#documents`), 특허·인용문, 이전 푸터(`foot-grid`·`foot-legal`·사업자 상세). 흰 종이 `.dev-paper` 위에 렌더. 접힘 안 해시 링크는 해당 details 를 먼저 여는 스크립트 추가.
+- **하단 푸터(캄프 스타일)**: 링크 행 `AIDODO AXC` + AX 무료 진단 리포트·진단 설문(12분)·이용약관·개인정보처리방침 → 접힘 1 `AI·개발자용 안내 보기`(llms.txt·llms-full·robots·sitemap·ai-catalog·MCP·B2B 디렉터리·276명 조직도) → 접힘 2 `AIDODO 패밀리 사이트 보기`(10카드) → 법정 사업자 고지 2줄 + `© 2026 주식회사 케이알시스 · KRSYS Inc.`. `<main>` 이 `<footer>` 를 감싸도록 변경. EN(`en/index.html`)도 같은 구조(라벨 `AI & developer notes` · `AIDODO family sites`).
+- **실측 Before → After**: 페이지 높이 390 **49,119→18,810px** · 1440 **28,029→11,099px** · 360 50,986→19,145px(EN 390 18,120px · 1440 10,537px). 푸터 390 2,448→441px · 1440 1,248→359px. 가로 넘침 0(360·390·1440, 접힘 열림 포함) · 콘솔 오류 0 · 실패 요청 0(라이브). 라이브 Playwright **99/99**. GEO 공식 API **96 A → 96 A**(본문 추출 91.7%→97.2%, main 31,241→33,893자; 기존 jsonld url/aidodo.kr 불일치 1건은 그대로 — JSON-LD 무수정). MCP `/mcp/public` 9도구 `aac6046b…2364` · `/mcp` 46도구 `893c2c21…f551` 해시 동일.
+- **판크 명함**: 같은 card_id 중복 0(차수빈 본부장 CTA 링크 반복 9회 · 전문 영업 한도경·유지훈 카드 각 1회). 외국인 한글 발음 병기 0건.
+- **파일**: `index.html` · `en/index.html` (inline CSS·JS만 수정, 하위 페이지 영향 0 — 전 하위 페이지 200).
+- 스크린샷: `downloads/axc-clean-390-top.png` · `axc-clean-390-bottom.png` · `axc-clean-1440-top.png` · `axc-clean-1440-bottom.png` · `axc-clean-390-aidev-open.png` · `axc-clean-1440-family-open.png`
+- 증빙: `downloads/axc-geo-before.json` / `axc-geo-after.json` · `axc-mcp-hash-before.txt` / `-after.txt` · `.scratch/axc-clean-20261224/` (`restructure.py`·`local_qa.py`·`live_qa.py`·`before_measure.json`·`local_qa_out.txt`·`live/live_qa_out.txt`)
+
 ## 2026-12-17 — 좌측 레일 전 화면 ☰ 접힘형 통일 (커밋 `ad6a4fb`)
 
 - **요청**: 좌측 사이드메뉴가 1120px 이상에서 고정 노출되던 것을 **데스크톱에서도 기본 접힘 + 좌측 상단 ☰ 클릭 시 서랍**으로 바꾸고, 본문이 전체 폭으로 보이게.
