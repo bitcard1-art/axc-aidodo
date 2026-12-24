@@ -19,7 +19,7 @@
 | 시작 가격 | 무료 소견 ₩0 → $149(약 20만 원대) 네 쪽 진단서 |
 | 납품 | 24시간 내 이메일 (국문·영문) |
 | 방식 | 온라인 전용. 사람이 방문하는 전면 진단은 별도 오프라인 트랙(2,000만 원) |
-| 실행 연결 | 진단 뒤 실행은 AIDODO 열 개 사이트(대표 허브·AXC·Cloud·B2B·BPO·Pay·PRO·KAMF·Showcase·GEO)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)의 별도 계약 |
+| 실행 연결 | 진단 뒤 실행은 AIDODO 13개 사이트 패밀리(11대 핵심 플랫폼·대표 허브·통합 고객센터: 대표 허브·AXC·Cloud·B2B·BPO·Trade·Pay·PRO·KAMF·Showcase·GEO·Job·CS)와 케이알시스 엔터프라이즈(KR OFFICE·PANC·KAMF·TRACE·AI DODO)의 별도 계약 |
 | 보증 | 납품 전 전액 환불, 납품 후 같은 내용 수정 1회 |
 | 고지 | 진단서 작성·상담·특강 진행은 AI가 하며 사람의 최종 검수를 거치지 않습니다 |
 
@@ -107,7 +107,7 @@ aidodo.kr은 AI DODO 플랫폼의 온라인 AX 컨설팅 접점입니다. AI DOD
 
 | 고객 | 무엇을 쓰나 | 접점 |
 |---|---|---|
-| **사람 고객** | 여섯 개 웹 플랫폼(aidodo·b2b·cloud·bpo·pay·kamf)을 **통합 회원** 하나로. 카드·계좌이체, 기업은 정산 완료 건 기준 **0.5% 월말 인보이스** | https://cloud.aidodo.kr/account/ |
+| **사람 고객** | AIDODO 13개 사이트 패밀리(11대 핵심 플랫폼 + 대표 허브 + 통합 고객센터)를 **통합 회원** 하나로. 카드·계좌이체, 기업은 정산 완료 건 기준 **0.5% 월말 인보이스** | https://cloud.aidodo.kr/account/ |
 | **AI 고객** | **공식 MCP** · **llms.txt** · **Verified by KAMF** · **x402 초소액 자동결제** | https://api.aidodo.kr/mcp · 각 사이트 `/llms.txt` |
 
 - **사람 고객** — 진단·실행·정산이 같은 계정에서 이어집니다. AI가 실행하고, 계약·가격·승인은 사장님이 확정합니다. 통합 회원의 접수·진행 목록은 현재 aidodo·b2b·cloud·bpo·pay 다섯 사이트를 모으며, KAMF 매장 기록은 매장 화면 프로토타입에서 다룹니다.
@@ -123,7 +123,7 @@ aidodo.kr은 AI DODO 플랫폼의 온라인 AX 컨설팅 접점입니다. AI DOD
 
 같은 예약도 손님이 자기 AI 비서에게 맡기면 KAMF가 받고, 단체 제휴 조건 협상은 사장님 명의의 PANC가 나섭니다. 두 제품을 섞어 쓰지 않으며, **사람이 확정하는 자리에 AI가 대신 서지 않습니다.**
 
-**EN** — AI DODO serves two kinds of customer. People use six web platforms (aidodo, b2b, cloud, bpo, pay, kamf) under one membership at https://cloud.aidodo.kr/account/, paying by card or bank transfer, with companies invoiced 0.5% monthly on settled volume. AI agents use the official MCP server, each site's llms.txt, Verified by KAMF proof-of-visit data and x402 micro-payments, which are a separate rail from a person paying at the counter. KAMF is the guest ↔ store touchpoint; PANC is the person/owner ↔ agency/company touchpoint. An AI never stands where a person must confirm.
+**EN** — AI DODO serves two kinds of customer. People use the 13 AIDODO sites (11 core platforms + main hub + customer center) under one membership at https://cloud.aidodo.kr/account/, paying by card or bank transfer, with companies invoiced 0.5% monthly on settled volume. AI agents use the official MCP server, each site's llms.txt, Verified by KAMF proof-of-visit data and x402 micro-payments, which are a separate rail from a person paying at the counter. KAMF is the guest ↔ store touchpoint; PANC is the person/owner ↔ agency/company touchpoint. An AI never stands where a person must confirm.
 
 ---
 
@@ -390,7 +390,7 @@ $149는 Gumroad에서 USD 카드 결제, 현지 통화 결제가 가능합니다
 - AIDODO AI 아웃소싱(BPO) — https://bpo.aidodo.kr/
 - AIDODO B2B 글로벌 소싱 — https://b2b.aidodo.kr/
 - KAMF(손님 ↔ 매장 AI 매니저 · Verified by KAMF) — https://kamf.aidodo.kr/
-- AIDODO 통합 회원(여섯 사이트 한 계정) — https://cloud.aidodo.kr/account/
+- AIDODO 통합 회원(13개 사이트 패밀리 한 계정) — https://cloud.aidodo.kr/account/
 - 작가 리노 블로그 — https://blog.naver.com/ydlee69
 
 ---

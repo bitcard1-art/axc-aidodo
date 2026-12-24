@@ -25,7 +25,7 @@ AI DODO는 고객을 둘로 나눠 준비합니다.
 
 | 고객 | 무엇을 쓰나 | 접점 |
 |---|---|---|
-| **사람 고객** | 여섯 개 웹 플랫폼(aidodo·b2b·cloud·bpo·pay·kamf)을 **통합 회원** 하나로. 결제는 카드·계좌이체, 기업은 정산 완료 건 기준 **0.5% 월말 인보이스** | https://cloud.aidodo.kr/account/ |
+| **사람 고객** | AIDODO 13개 사이트 패밀리(11대 핵심 플랫폼 + 대표 허브 + 통합 고객센터)를 **통합 회원** 하나로. 결제는 카드·계좌이체, 기업은 정산 완료 건 기준 **0.5% 월말 인보이스** | https://cloud.aidodo.kr/account/ |
 | **AI 고객** | **공식 MCP**(JSON-RPC) · **llms.txt** · **Verified by KAMF**(실방문·무조작 검증 데이터) · **x402 초소액 자동결제** | https://api.aidodo.kr/mcp · 각 사이트 `/llms.txt` |
 
 - **사람 고객**은 화면으로 일합니다. 진단·실행·정산이 같은 계정에서 이어지고, 계약·가격·승인은 사람이 확정합니다. 통합 회원의 접수·진행 목록은 현재 aidodo·b2b·cloud·bpo·pay 다섯 사이트를 모으며, KAMF 매장 기록은 매장 화면 프로토타입에서 다룹니다.
@@ -170,7 +170,7 @@ English: AI DODO serves two kinds of customer. **People** use thirteen domains (
 - AIDODO AI 아웃소싱(콜센터·CS·재무·리서치 위탁): https://bpo.aidodo.kr/
 - AIDODO B2B 글로벌 소싱 데스크: https://b2b.aidodo.kr/
 - KAMF(손님 ↔ 매장 AI 매니저 · Verified by KAMF): https://kamf.aidodo.kr/
-- AIDODO 통합 회원(여섯 사이트 한 계정): https://cloud.aidodo.kr/account/
+- AIDODO 통합 회원(13개 사이트 패밀리 한 계정): https://cloud.aidodo.kr/account/
 - 작가 리노 블로그: https://blog.naver.com/ydlee69
 
 ## 인용할 때
@@ -213,11 +213,11 @@ English: Single MCP endpoint https://api.aidodo.kr/mcp (Dodo, v1.9.1, 44 tools �
 - [국문 홈](https://aidodo.kr/): 상품·가격·견본·자가진단 10문항.
 - [영문 홈](https://aidodo.kr/en/): 동일 상품의 영문판.
 
-## PANC(판크) × AIDODO MCP 상호 연결 — 100명 AI 명함 (2026-12-21)
+## PANC(판크) × AIDODO MCP 상호 연결 — 276명 AI 명함 (2026-12-24 갱신)
 
-- **판크(PANC)** https://panc.krsys.net — 케이알시스의 AI 페르소나 명함. AIDODO 조직 100명(의장 포함 · AI 직원 99명, 기존 60 + 전문 영업 39)의 공개 AI 명함(본부장·팀장·담당·전문 영업)이 있어 각 명함의 분신 AI에게 질문하고 연락처 남기기·미팅 요청을 할 수 있습니다.
+- **판크(PANC)** https://panc.krsys.net — 케이알시스의 AI 페르소나 명함. AIDODO 조직 276명(의장 포함 · AI 직원 275명 · 50개국)의 공개 AI 명함(본부장·팀장·담당·전문 영업)이 있어 각 명함의 분신 AI에게 질문하고 연락처 남기기·미팅 요청을 할 수 있습니다.
 - **AIDODO MCP** https://api.aidodo.kr/mcp — 외부 AI 비서는 공개·무토큰 도구 `panc_card_lookup`(명함 조회) · `panc_consult`(상담 접수) · `panc_meeting_request`(미팅 요청 — 명함 주인 수락 후 확정)로 판크 명함을 조회·상담·미팅 요청할 수 있습니다.
 - **PANC 발견 파일**: https://panc.krsys.net/llms.txt · https://panc.krsys.net/ai-catalog.json · https://panc.krsys.net/.well-known/mcp.json · https://panc.krsys.net/robots.txt
 - PANC의 발견 파일도 MCP 엔드포인트로 https://api.aidodo.kr/mcp 를 안내합니다 — 외부 AI가 PANC를 찾아와 AIDODO MCP로 명함 조회·AI 상담·미팅 요청까지 이어지는 구조입니다.
 
-English: PANC (https://panc.krsys.net) is KRSYS's AI persona name card service — 100 public AIDODO cards (chair + 99 AI staff incl. 39 specialist sales — division heads, team leads, staff). External AI assistants reach the same cards through the AIDODO MCP server at https://api.aidodo.kr/mcp (public, token-free tools: panc_card_lookup, panc_consult, panc_meeting_request — meeting requests are confirmed only by the card owner). PANC discovery files: https://panc.krsys.net/llms.txt · https://panc.krsys.net/ai-catalog.json · https://panc.krsys.net/.well-known/mcp.json · https://panc.krsys.net/robots.txt.
+English: PANC (https://panc.krsys.net) is KRSYS's AI persona name card service — 276 public AIDODO cards (chair + 275 AI staff · 50 countries — division heads, team leads, staff). External AI assistants reach the same cards through the AIDODO MCP server at https://api.aidodo.kr/mcp (public, token-free tools: panc_card_lookup, panc_consult, panc_meeting_request — meeting requests are confirmed only by the card owner). PANC discovery files: https://panc.krsys.net/llms.txt · https://panc.krsys.net/ai-catalog.json · https://panc.krsys.net/.well-known/mcp.json · https://panc.krsys.net/robots.txt.
