@@ -6,6 +6,13 @@
 
 # 배포·검증 기록 — axc.aidodo.kr (bitcard1-art/axc-aidodo)
 
+## 2026-12-24 — 🧹 '열 개 사이트·10개 사이트' 옛 표기 → 'AIDODO 13개 사이트 패밀리' 정본 정리 (커밋 `8094e59`)
+
+- **지시**: 의장 "axc.aidodo.kr 메타의 열 개 사이트 문구도 바로 정리해 주세요."
+- **변경(전→후)**: `열 개 사이트` / `10개 사이트` / `여섯·six platforms` → **`AIDODO 13개 사이트 패밀리(11대 핵심 플랫폼 · 대표 허브 · 통합 고객센터)`**. 대상: `index.html`(meta·og·twitter·JSON-LD 3·본문 18) · `en/index.html`(Ten sites·six platforms 15곳) · `terms.html`·`privacy.html`(약관 적용 대상 `10개 사이트(대표 허브+9개 플랫폼)` → `11대 핵심 플랫폼 + 대표 허브·통합 고객센터`, 약관 사이트 표 10→13행(Trade·Job·CS 추가), 최종 개정 2026-12-24) · `pro/`·`directory/`·`404.html`·`llms.txt`·`llms-full.txt`·`b2b/` 하위 9개 · `.well-known/mcp.json`. 패밀리 카드 `index`·`en`·`pro`·`directory` 10→13장(Trade·CS·Job 추가), `index` 실행 지도 10→13항목.
+- **함께 정리(axc에 남아 있던 옛 표기)**: 판크 AI 명함 `100명 체제(의장 포함 · AI 직원 99명 · 전문 영업 39명)` → `276명 체제(의장 포함 · AI 직원 275명 · 50개국)` (`index.html`·`llms.txt`·`.well-known/mcp.json`), Pay Hub `12개 플랫폼` → `13개 도메인`.
+- **검증(라이브 31파일)**: 전 파일 HTTP 200 · 구표기(`열 개 사이트`·`10개 사이트`·`Ten sites`·`six platforms`·`100명 체제`) **0건** · Playwright `/`·`/en/`·`/pro/` 1440·390 콘솔 오류 0 · 가로 넘침 0px.
+
 ## 2026-12-24 — ✨ UI 단순화 + 하단 캄프식 정리 (GEO·MCP 무손상, 커밋 `e8c478f` · `48b4d7b`)
 
 - **지시**: 12-23 완료한 7개 사이트(`kamf`·`showcase`·`pro`·`trade`·`b2b`·`bpo`·`geo`)와 같은 원칙으로 `axc.aidodo.kr` UI 단순화. 사람 눈엔 핵심만 · GEO/MCP 문구는 하단 기본 접힘 · 문구·데이터 삭제 0 · 판크 명함 중복 0 · 가격($149·40·80·150만·2,000만 원) 유지.
