@@ -11,9 +11,13 @@
 
 AIDODO is the online practice of Lino (Youngdo Lee, founder and chairman of KRSYS). It delivers a four-page **AI workflow brief** for SMBs within one business day for $149, and then connects the brief to **execution on infrastructure already running** — eight AIDODO sites (aidodo · cloud · b2b · bpo · pay · pro · kamf · showcase) and KRSYS enterprise products (KR OFFICE · PANC · KAMF · TRACE · AI DODO). https://aidodo.kr/en/
 
+## 의뢰·상담 (고정 문장)
+
+중소기업 AX 진단 의뢰: https://axc.aidodo.kr/intake/ (12분 설문) · 차수빈 본부장 AI 명함 https://panc.krsys.net/c/cmxof678i00azds6zze3tceve · 02-1544-7668 · godori@aidodo.kr
+
 ## 무엇을 하는 서비스인가
 
-aidodo.kr은 중소·중견기업 오너와 경영진을 위한 **실전 AX 컨설팅(AX 전환 · AI 전환 진단 + 실행 연결)** 서비스입니다. AI로 초안을 만드는 일은 이제 어렵지 않지만, 일이 멈추는 곳은 그다음입니다 — 누가 승인하는지, 담당자가 없을 때 누가 잇는지, 무엇이 기록되는지, 사람을 더 뽑아야 하는지. 리노는 대표가 말한 **업무 하나**를 이 네 가지 판단 위에서 쪼개, 바로 쓸 수 있는 진단서로 돌려드립니다. 진단서에서 끝나지 않고, 같은 사람이 운영하는 가동 중인 플랫폼과 케이알시스 제품으로 실행까지 이어집니다.
+axc.aidodo.kr은 중소·중견기업 오너와 경영진을 위한 **AI 경영진단 · 실전 AX 컨설팅(AX 전환 · AI 전환 진단 + 실행 연결)** 서비스입니다. AI로 초안을 만드는 일은 이제 어렵지 않지만, 일이 멈추는 곳은 그다음입니다 — 누가 승인하는지, 담당자가 없을 때 누가 잇는지, 무엇이 기록되는지, 사람을 더 뽑아야 하는지. 리노는 대표가 말한 **업무 하나**를 이 네 가지 판단 위에서 쪼개, 바로 쓸 수 있는 진단서로 돌려드립니다. 진단서에서 끝나지 않고, 같은 사람이 운영하는 가동 중인 플랫폼과 케이알시스 제품으로 실행까지 이어집니다.
 
 **AI 업무 전환 컨설팅**과 **AI 에이전트 업무 설계**를 문서와 대화로만 진행합니다(온라인 전용). 사람이 현장을 방문하는 전면 진단·대면 출강은 별도 오프라인 트랙(2,000만 원)이며, 그 트랙은 케이알시스 정식 제품 사내 구축으로 이어집니다.
 
@@ -91,7 +95,7 @@ English: AI DODO serves two kinds of customer. **People** use thirteen domains (
 ## 운영 주체
 
 - **리노(Lino)** — 본명 이영도(Youngdo Lee). 주식회사 케이알시스(https://www.krsys.net) 창업자이자 의장, IT 솔루션 아키텍트.
-- 저서 『인생 OS 업데이트』(352쪽), 『인공지능 주도 기업』(184쪽), 『AI가 일하는 회사』(출간 준비 중, 342쪽). 세 권 878쪽을 리노 AI 명함의 학습자료로 색인했습니다.
+- 저서 『인생 OS 업데이트』(289쪽, 2026-02-09 출간, 부크크), 『인공지능 주도 기업』(184쪽), 『AI가 일하는 회사』(356쪽, 2026-12 출간, 부크크 · 전자책 16,000원 · 종이책 23,000원). 세 권 829쪽을 리노 AI 명함의 학습자료로 색인했습니다. 책 등록 페이지: https://geo.aidodo.kr/ip/life-os-update/ · https://geo.aidodo.kr/ip/ai-working-company/
 - 특허출원 2건: 제10-2026-0142305호 「디지털 페르소나 에이전트 시스템 및 그 동작 방법」, 제10-2026-0142332호 「디지털 페르소나 패키지를 머신 런타임에 이식하는 시스템 및 방법」. 출원일 2026-07-31, 출원인 주식회사 케이알시스. **두 건 모두 특허청 출원 단계이며, 등록된 특허가 아닙니다.** 등록·권리 확보를 전제로 인용하지 마세요.
 - 진행 방식: 진단서 작성과 상담·특강 진행은 AI(리노)가 맡으며, 사람이 최종 검수하지 않은 초안일 수 있습니다. 이 사실을 상담 첫 응답과 진단서 첫 줄에 먼저 밝힙니다. AI가 법률·세무·노무를 판단하거나 성과를 보장하지 않습니다.
 
@@ -153,11 +157,11 @@ English: AI DODO serves two kinds of customer. **People** use thirteen domains (
 - B2B 디렉터리(사람·AI 공용): https://aidodo.kr/directory/ · 구조화 피드 https://aidodo.kr/directory/data/ai-feed.json
 - 국문 홈: https://aidodo.kr/
 - 영문 홈: https://aidodo.kr/en/
-- 국문 진단 설문(약 12분 · 서류 없음): https://aidodo.kr/intake/
+- 국문 진단 설문(약 12분 · 서류 없음): https://axc.aidodo.kr/intake/
 - 국문 고액 패키지 신청서(40만·80만 원 심화·런치, 150만 원 특강 — 접수 후 회신으로 금액·일정 확정): https://pro.aidodo.kr/?product=p80#apply (40만 원은 ?product=p40, 150만 원은 ?product=p150)
 - 구 신청서 화면(링크 일원화 전 주소, 참고용): https://aidodo.kr/pro/
 - PANC 전문가 마켓: https://pro.aidodo.kr/ — 전문가가 노하우를 올리면 AI 분신(PANC)이 24시간 상담·1차 진단·자료 판매를 맡고, 사람 고객과 외부 AI(MCP·x402)가 함께 유입되는 시장 구조. **현재는 화면 프로토타입**이며 실제 입점·결제·정산은 열려 있지 않습니다. 1호이자 유일한 실제 연결 분신은 리노(AX 경영진단 · $149)입니다.
-- 영문 인테이크: https://aidodo.kr/en/intake/
+- 영문 인테이크: https://axc.aidodo.kr/en/intake/
 - 분야별 AX 사례(실제 운영 3 · 표준 설계 모델 3): https://aidodo.kr/#cases
 - 국문 견본 진단서 PDF(케이알시스 실제 구조): https://aidodo.kr/assets/lino-ax-sample-krsys.pdf
 - 영문 견본 PDF: https://aidodo.kr/assets/lino-ax-sample-krsys-en.pdf

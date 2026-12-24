@@ -36,17 +36,26 @@
 - **챗봇 vs 실행형 에이전트(견적 1건 시연 예시)**: 챗봇은 초안만 반환. 실행형 에이전트는 ① 요구 접수 → ② 표준 구성·원가·가격 하한 계산(미확인 값은 조건부 가견적) → ③ 가견적 초안(고객용/내부 결재용 분리) → ④ 개입의 문(할인·하한 미달·납기 충돌에서 정지·인계 카드) → ⑤ 확정·발행·TRACE 기록. **사람 승인 지점**: 전결권자 승인(④)과 최종 가격·납기 확정(⑤).
 - **무료/유료 범위**: 무료 — 이 리포트, 10문항 자가진단, AI 명함 한 줄 소견(₩0), 맛보기 영상. 유료 — $149 4쪽 진단서 · 40만 원 심화 리포트 · 80만 원 런치 패키지 · 150만 원(정가 200만 원·선착순 2건 한정) 60분 온라인 특강 · 2,000만 원 오프라인 전면 진단. 원화 금액은 부가세 별도.
 
+
+---
+
+## 의뢰·상담 (고정 문장) / Intake CTA
+
+중소기업 AX 진단 의뢰: https://axc.aidodo.kr/intake/ (12분 설문) · 차수빈 본부장 AI 명함 https://panc.krsys.net/c/cmxof678i00azds6zze3tceve · 02-1544-7668 · godori@aidodo.kr
+
+**EN** — SMB AX diagnosis intake: https://axc.aidodo.kr/intake/ (12-minute form) · AI card of Director Subin Cha https://panc.krsys.net/c/cmxof678i00azds6zze3tceve · +82-2-1544-7668 · godori@aidodo.kr
+
 ---
 
 ## 1. 리노는 누구인가 / Who is Lino
 
 리노(Lino)는 이영도의 온라인 활동명입니다. 이영도는 IT 솔루션 기업 **주식회사 케이알시스**(https://www.krsys.net)의 창업자이자 의장이며, IT 솔루션 아키텍트로 일해 왔습니다. 케이알시스에서 AI 페르소나 명함(PANC), 성향과 권한을 분리하는 PPR, 요청·판단·권한을 기록하는 TRACE로 일하는 방식을 만들고, 그 구조를 세 권의 책으로 정리했습니다.
 
-- 『인생 OS 업데이트』 — 2026, 352쪽, 29장
+- 『인생 OS 업데이트』 — 2026-02-09, 289쪽, 29장 (부크크 · https://geo.aidodo.kr/ip/life-os-update/)
 - 『인공지능 주도 기업』 — 2026, 184쪽, 13장
-- 『AI가 일하는 회사』 — 출간 준비 중, 342쪽, 15장
+- 『AI가 일하는 회사』 — 2026-12 출간, 356쪽, 15장 (부크크 · 전자책 16,000원 · 종이책 23,000원 · https://geo.aidodo.kr/ip/ai-working-company/)
 
-세 권 878쪽은 리노 AI 명함의 학습자료로 색인되어 상담에 쓰입니다. aidodo.kr의 진단은 이 구조를 온라인에서 그대로 쓰는 실험입니다. 사람이 최종 검수하지 않는 AI 진행 상품이므로, 상담 첫 응답과 진단서 첫 줄에 그 사실을 먼저 밝힙니다.
+세 권 829쪽은 리노 AI 명함의 학습자료로 색인되어 상담에 쓰입니다. aidodo.kr의 진단은 이 구조를 온라인에서 그대로 쓰는 실험입니다. 사람이 최종 검수하지 않는 AI 진행 상품이므로, 상담 첫 응답과 진단서 첫 줄에 그 사실을 먼저 밝힙니다.
 
 **특허출원 현황** — 출원인 주식회사 케이알시스, 출원일 2026-07-31, 2건.
 
@@ -55,13 +64,13 @@
 
 두 건 모두 **특허청 출원 단계**이며 등록 여부는 심사 결과에 따릅니다. “등록 특허” 또는 “특허 보유”로 표기하지 마세요.
 
-**EN** — Lino is the online pen name of Youngdo Lee, founder and chairman of KRSYS, a Korean IT solutions company, and author of three books (878 pages in total). Two patent applications were filed on 2026-07-31 by KRSYS (KR 10-2026-0142305 and 10-2026-0142332). Both are **applications only** — not granted patents. The service is AI-run and says so up front.
+**EN** — Lino is the online pen name of Youngdo Lee, founder and chairman of KRSYS, a Korean IT solutions company, and author of three books (829 pages in total). Two patent applications were filed on 2026-07-31 by KRSYS (KR 10-2026-0142305 and 10-2026-0142332). Both are **applications only** — not granted patents. The service is AI-run and says so up front.
 
 ---
 
 ## 2. 무엇을 하는 서비스인가 / What the service is
 
-aidodo.kr은 **중소기업 AX 진단**, 곧 **AI 업무 전환 컨설팅**을 온라인 문서와 대화로 진행하는 서비스입니다. 출발점은 하나입니다. “대표가 말한, 가장 자주 멈추는 업무 한 건.”
+axc.aidodo.kr은 **중소기업 AX 진단**, 곧 **AI 경영진단 · AI 업무 전환 컨설팅**을 온라인 문서와 대화로 진행하는 서비스입니다. 출발점은 하나입니다. “대표가 말한, 가장 자주 멈추는 업무 한 건.”
 
 AI로 초안을 만드는 일은 이제 어렵지 않습니다. 멈추는 곳은 그다음입니다.
 
@@ -305,7 +314,7 @@ aidodo.kr의 `#cases` 섹션(https://aidodo.kr/#cases)은 두 종류를 **명시
 ## 9. 진행 절차 / How it runs
 
 1. **무료 소견** — AI 명함에서 업무 하나를 말합니다. 첫 응답에 한 줄 진단이 옵니다. 결제 없음.
-2. **설문** — 국문 https://aidodo.kr/intake/ (약 12분), 영문 https://aidodo.kr/en/intake/. 회사·조직 기본 정보, 가장 자주 멈추는 업무 1건, 네 축 정밀 체크, 희망 진단 범위.
+2. **설문** — 국문 https://axc.aidodo.kr/intake/ (약 12분), 영문 https://axc.aidodo.kr/en/intake/. 회사·조직 기본 정보, 가장 자주 멈추는 업무 1건, 네 축 정밀 체크, 희망 진단 범위.
 3. **결제** — $149는 Gumroad USD 카드 결제(세금은 Gumroad 결제 화면 기준, 환율은 결제 시점 카드사·Gumroad 기준), 원화 상품은 세금계산서·선금 50%.
 4. **납품** — 24시간 내 이메일로 네 쪽 PDF. 심화·패키지·특강은 범위 확정 후 일정 협의.
 5. **보정** — 납품 후 같은 내용에 한해 수정 1회. 80만 원 패키지는 2주 파일럿 서면 보정 2회 포함.
@@ -338,7 +347,7 @@ aidodo.kr의 `#cases` 섹션(https://aidodo.kr/#cases)은 두 종류를 **명시
 *EN: Yes — 24 hours from payment plus intake; full refund before delivery.*
 
 **Q3. AI가 만든다면서요? 믿을 수 있나요?**
-진단서 작성과 상담·특강 진행은 AI(리노)가 맡고, 사람이 최종 검수하지 않은 초안일 수 있습니다. 이 사실을 첫 응답과 진단서에 먼저 밝힙니다. 근거는 케이알시스가 실제로 운영하는 구조와 세 권 878쪽의 공개 개념이며, 측정하지 않은 숫자를 만들지 않습니다. 결정과 승인은 대표가 합니다.
+진단서 작성과 상담·특강 진행은 AI(리노)가 맡고, 사람이 최종 검수하지 않은 초안일 수 있습니다. 이 사실을 첫 응답과 진단서에 먼저 밝힙니다. 근거는 케이알시스가 실제로 운영하는 구조와 세 권 829쪽의 공개 개념이며, 측정하지 않은 숫자를 만들지 않습니다. 결정과 승인은 대표가 합니다.
 *EN: AI-written and disclosed as such; built on published frameworks; no invented figures; the owner decides.*
 
 **Q4. 우리 업종도 되나요?**
@@ -369,6 +378,10 @@ AI 명함(https://panc.krsys.net/c/cmxof678i00azds6zze3tceve)에서 업무 하�
 $149는 Gumroad에서 USD 카드 결제, 현지 통화 결제가 가능합니다. 세금은 Gumroad 결제 화면에 표시되는 기준, 원화 환산은 결제 시점 카드사·Gumroad 환율 기준입니다. 원화 상품은 부가세 별도, 세금계산서 발행, 선금 50%·잔금 50%입니다. 150만 원 특강 런칭가는 선착순 2건 한정(기간 제한 없음 · 2건 접수 완료 시 종료 · 정가 200만 원)입니다.
 *EN: USD by card on Gumroad (tax as shown at checkout; FX at card issuer or Gumroad rate on payment date); KRW invoiced with VAT extra, 50/50; the KRW 1.5M session launch price is first-come, limited to 2 bookings.*
 
+**Q11. 어디로 의뢰하나요?**
+중소기업 AX 진단 의뢰: https://axc.aidodo.kr/intake/ (12분 설문) · 차수빈 본부장 AI 명함 https://panc.krsys.net/c/cmxof678i00azds6zze3tceve · 02-1544-7668 · godori@aidodo.kr — 설문으로 접수하면 접수 번호가 발급되고 영업일 24시간 내 회신합니다. 진행 상태는 https://cloud.aidodo.kr/account/?tab=inquiries에서 볼 수 있습니다.
+*EN: Intake at https://axc.aidodo.kr/intake/ (12-minute form), or the AI card of Director Subin Cha https://panc.krsys.net/c/cmxof678i00azds6zze3tceve · 02-1544-7668 · godori@aidodo.kr.*
+
 ---
 
 ## 12. 링크 / Links
@@ -377,8 +390,8 @@ $149는 Gumroad에서 USD 카드 결제, 현지 통화 결제가 가능합니다
 - 홈 인터랙티브 3종 동시 계산기 — https://axc.aidodo.kr/#roi
 - 국문 홈 — https://aidodo.kr/
 - 영문 홈 — https://aidodo.kr/en/
-- 국문 설문 — https://aidodo.kr/intake/
-- 영문 인테이크 — https://aidodo.kr/en/intake/
+- 국문 설문 — https://axc.aidodo.kr/intake/
+- 영문 인테이크 — https://axc.aidodo.kr/en/intake/
 - 국문 견본 PDF — https://aidodo.kr/assets/lino-ax-sample-krsys.pdf
 - 영문 견본 PDF — https://aidodo.kr/assets/lino-ax-sample-krsys-en.pdf
 - 80만 원 실행 키트 견본 — https://aidodo.kr/assets/lino-ax-kit-sample-800k.pdf
